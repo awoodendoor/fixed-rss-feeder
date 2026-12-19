@@ -19,7 +19,7 @@
           "publishedOn": "2026-12-18T09:41:08.000Z",
           "wordCount": 665,
           "title": "本周看什么 | 最近值得一看的 9 部作品",
-          "imageUrl": "https://rssfile.sspai.com/2026/12/18/article/f887fe90-efd7-3b0c-fab6-2f5763863dbd.png?imageMogr2/auto-orient/format/webp/ignore-error/1"
+          "imageUrl": "https://rssfile.sspai.com/2026/12/18/article/f887fe90-efd7-3b0c-fab6-2f5763863dbd.png?imageMogr2/auto-orient/ignore-error/1"
         },
         {
           "id": "https://sspai.com/prime/story/inside-release-notes-261218",
@@ -57,7 +57,7 @@
           "description": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。查看全文",
           "link": "https://sspai.com/post/120954",
           "publishedOn": "2026-12-18T00:47:22.000Z",
-          "wordCount": 1286,
+          "wordCount": 1287,
           "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
           "imageUrl": "https://rssfile.sspai.com/12/18/2026/article/1ea914ae-dc0a-0353-43a4-f86c56e825ac.png?imageMogr2/auto-orient/ignore-error/1"
         },
@@ -99,7 +99,7 @@
           "publishedOn": "2026-12-17T03:30:39.000Z",
           "wordCount": 451,
           "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
-          "imageUrl": "https://rssfile.sspai.com/2026/12/12/16ae692ae60082b5bf616616ddefa0e8.png?imageMogr2/auto-orient/format/webp/ignore-error/1"
+          "imageUrl": "https://rssfile.sspai.com/2026/12/12/16ae692ae60082b5bf616616ddefa0e8.png?imageMogr2/auto-orient/ignore-error/1"
         },
         {
           "id": "https://sspai.com/post/120876",
@@ -118,6 +118,86 @@
       "feedUrl": "https://plink.anyfeeder.com/zaobao/realtime/world",
       "siteUrl": "https://www.zaobao.com/realtime/world",
       "articles": [
+        {
+          "id": "https://www.zaobao.com.sg/news/world/story20261219-10177753",
+          "author": "联合早报",
+          "description": "美国人工智能（AI）巨头Anthropic说，会加强对AI研究领域使用公司旗下AI助手Claude的各项保障措施；在公司下一代大语言模型Opus中，会禁止进行与“预训练”相关的研究，从而防止AI技术出现难以控制的快速演进。 \n路透社报道，Anthropic星期五（12月18日）发布上述新政策。根据公告，Claude将拦截与任何“预训练”相关的请求。\n预训练是大语言模型构建过程中的首要阶段。\n据悉，Anthropic所限制的研究范畴，涵盖训练数据、分词器（tokenizers）、模型架构、优化器，以及不同规模模型的扩展研究。\nAnthropic还说，会调整公司旗下公开模型（如Claude Opus 5.5）的训练方式，以便放缓这些模型在相关领域的能力提升速度。\nAnthropic希望能够确保，新模型在这些方面的能力不会大幅超越Claude Opus 5.5。\nClaude Opus 5.5是Anthropic于今年9月底发布的 Claude 5.5系列首款旗舰模型，主打长时间运行的编码智能体（Coding Agent）、电脑操作（Computer Use）与复杂知识工作。",
+          "link": "https://www.zaobao.com.sg/news/world/story20261219-10177753",
+          "publishedOn": "2026-12-19T03:11:33.000Z",
+          "wordCount": 618,
+          "title": "Anthropic加强Claude保障措施 限制预训练研究",
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/811080007bdf131503b3bb24a4f46876d459c6f3821afc902a4a4d31622fa4b6"
+        },
+        {
+          "id": "https://www.zaobao.com.sg/news/world/story20261219-10177540",
+          "author": "联合早报",
+          "description": "美国总统特朗普说，商务部长卢特尼克与财政部长贝森特已会晤，并解决了双方在对华出口英伟达高端晶片限制问题上的分歧。 \n路透社报道，特朗普星期五（12月18日）在佛罗里达州海湖庄园向记者发表这番言论。\n卢特尼克与贝森特都是特朗普本届内阁中的要员，但两人在对华出口晶片限制政策上立场不一。贝森特属于强硬派，主张严堵漏洞；卢特尼克则持温和立场，被指在落实限制措施问题上处理不力。\n特朗普作上述讲话前，卢特尼克星期四（17日）在国会出席参议院银行委员会的听证会。他将对华晶片出口相关决策的责任，归咎于贝森特和美国贸易代表格里尔等其他官员。\n特朗普则说，他本人参加了星期五与卢特尼克、贝森特以及白宫幕僚长米勒的会议；卢特尼克和贝森特属于“截然不同”的类型，但经过此次会议，他们已“团结一致”。",
+          "link": "https://www.zaobao.com.sg/news/world/story20261219-10177540",
+          "publishedOn": "2026-12-19T02:12:20.000Z",
+          "wordCount": 600,
+          "title": "特朗普：卢特尼克与贝森特已解决对华晶片出口分歧",
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/c8971638ddfba19707de641590ff5d1174d11139b9a789e73618931e2d52f9f1"
+        },
+        {
+          "id": "https://www.zaobao.com.sg/news/world/story20261219-10177493",
+          "author": "联合早报",
+          "description": "英伟达董事会说，特朗普政府高层确认黄仁勋不构成国家安全风险后，英伟达才重新聘用他担任首席执行官。\n路透社报道，英伟达董事会在日期为12月16日的信件中，阐明这一情况。\n黄仁勋因婚外情和出轨对象之一黄乐疑为中国间谍的丑闻，一度辞去英伟达首席执行官职务，但不久后官复原职。此事在人工智能（AI）和美国政界引发震动。\n英伟达目前面临联邦和州层面的调查。\n上述信函写给美国民主党参议员布克（Cory Booker）。信中说，在11月12日至16日期间，英伟达部分董事会成员和代表曾就国家安全和经济安全问题，与多名高级官员沟通，其中包括国家情报总监克莱顿（Jay Clayton）和财政部长贝森特。\n黄仁勋11月12日离任，英伟达董事会主席琼斯曾在11月17日表明，在独立调查尚未结束的情况下，公司无意让黄仁勋回归。\n贝森特还在11月15日声称，英伟达需要从公司外部寻找新的首席执行官。\n不过，这封信指出，11月22日，副总统万斯的国家安全顾问西姆斯（Cliff Sims）告诉英伟达董事会代表，让黄仁勋回归不会构成国家安全风险。\n次日，英伟达便宣布黄仁勋回归的消息，并称董事会认定他是领导英伟达的合适人选，他的复职符合公司及股东的最大利益。\n布克则在回信中表明，英伟达的回应只字未提美国总统特朗普，而特朗普本人曾声称是自己“促成了这笔交易”。\n特朗普曾力挺黄仁勋复职，此举招致国会两党议员不满。\n布克要求与琼斯会面，并要求英伟达在1月3日之前回答17个问题，其中包括是否有官员曾暗示黄仁勋不会面临刑事责任。\n黄仁勋已承认与黄乐有染，并坦承有英伟达晶片流入中国一事。不过，黄乐尚未受到刑事指控；北京方面否认她与中国情报机构有关。\n黄乐曾任新加坡云计算公司超速国际（Megaspeed International）的高管。根据特朗普政府星期五发布的《联邦公报》，华盛顿将超速国际在印度尼西亚的关联公司，以及其他数十家企业，列入禁止购买先进AI晶片的黑名单。\n这项举措扩大美国对可能违反出口管制规定的企业采取的限制措施。\n公告指出，上述措施针对超速国际印尼公司，以及位于约12个外国司法管辖区的企业，包括中国、新加坡、马来西亚和巴西。",
+          "link": "https://www.zaobao.com.sg/news/world/story20261219-10177493",
+          "publishedOn": "2026-12-19T02:09:37.000Z",
+          "wordCount": 618,
+          "title": "英伟达董事会：获美政府官员保证黄仁勋无国安风险后才复职",
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/5441cd5c4f3f85c3c1344c58cf16472a9968cfb15830767e83e3a6223490863e"
+        },
+        {
+          "id": "https://www.zaobao.com.sg/news/world/story20261219-10177266",
+          "author": "联合早报",
+          "description": "据资深外交官透露，联合国安全理事会成员国未能就新任联合国秘书长人选达成共识，现已决定推选一名“看守”秘书长来主持联合国工作。\n路透社报道，巴拿马常驻联合国代表德阿尔瓦（Eloy Alfaro de Alba）星期五（12月18日）透露这一消息。\n安理会成员国当天在纽约开会。德阿尔瓦说，各成员国会与本国政府磋商，并在来临星期一（21日）再次开会，探讨能否就任命一名看守秘书长达成共识。\n联合国现任秘书长古特雷斯的任期即将于12月31日结束，各方正为寻找继任者做最后努力。\n《联合国宪章》并未就如何处理领导层空缺问题作出规定，且此前从未出现过秘书长任期届满时还未选出继任者的情况。\n三位知情人士称，在星期五安理会会议期间，来自圭亚那的联合国高级官员波拉德（Catherine Pollard）被提名为看守秘书长的人选。\n其中一人说，波拉德的任期初步定为两个月。\n德阿尔瓦也说，获推选的看守秘书长任期可能为两个月，如有必要，还可延长。",
+          "link": "https://www.zaobao.com.sg/news/world/story20261219-10177266",
+          "publishedOn": "2026-12-19T01:26:33.000Z",
+          "wordCount": 617,
+          "title": "古特雷斯继任者仍未确定 安理会拟选联合国“看守”秘书长",
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/292ef650807c7976d8cceda2d10761cce0aeb97323e5a0d0b354a8b66cda97c1"
+        },
+        {
+          "id": "https://www.zaobao.com.sg/news/world/story20261219-10177251",
+          "author": "联合早报",
+          "description": "美国参议院候任多数党领袖舒默说，即将重掌国会的民主党会把为人工智能（AI）设置“护栏”列为最高优先事项。\n路透社报道，长期担任参议院民主党领袖的舒默星期五（12月18日）告诉记者：“美国人民要求我们采取行动，人们对AI及其自身乃至全世界的影响感到担忧，这种忧虑完全是有道理的。” \n他补充道：“我们计划在新一届国会初期就采取行动。委员会主席们已经在探讨立法构想，旨在解决一系列问题，包括在未来六个月内为AI设立强有力的护栏、管控数据中心建设，以及降低电力成本。” \n民主党人正在筹备多项有关AI的立法，这与共和党主导下国会的做法形成鲜明对比。 \n共和党很大程度上倾向于优先推动AI发展，而非进行监管，也拒绝针对AI技术实施限制措施。\n然而，美国公众对数据中心在全国范围内迅速扩张的反对情绪日益高涨，共和党也因未能有力应对这个问题，在11月中期选举中遭遇巨大阻力，最终丢掉国会两院控制权。\n共和党总统特朗普曾多次拒绝制定新的AI监管法规，声称现行法律已足够起到管控作用。",
+          "link": "https://www.zaobao.com.sg/news/world/story20261219-10177251",
+          "publishedOn": "2026-12-19T00:53:08.000Z",
+          "wordCount": 605,
+          "title": "舒默：为AI设置“护栏”是美参院民主党优先议程",
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/498ce0f6482acc767110faff96ff58d6511ed4504b43cd2106c1c5bd8e65c1c7"
+        },
+        {
+          "id": "https://www.zaobao.com.sg/news/world/story20261219-10177228",
+          "author": "联合早报",
+          "description": "法国国会在总统大选逼近之际通过2027年国家预算案，这是总统马克龙任期内的最后一份国家预算。\n综合法新社和新华社报道，法国国会星期五（12月18日）晚间宣布，否决部分议员就社会保障预算和国家预算问题提出的四项不信任动议，2027年社保和国家预算案在国会层面最终获得通过。\n这也意味着，总理勒科尔尼领导的少数派政府会在大选前继续履职。\n政府此前利用宪法中一项特殊条款，未经辩论就强行通过这份预算，随之引发极左政党提出不信任动议。\n不过，由于其他反对党决定不推翻政府，并强制举行新的选举，四项不信任动议所获支持均未达到法定多数。\n自12月8日起，勒科尔尼政府共七次援引法国宪法相关条款，绕过国会表决，分批通过两项预算案相关文本。\n每次启动宪法机制，都招致极左派和社会党提出不信任动议，使政府共经受14次不信任动议考验。\n马克龙曾在2024年决定提前举行立法选举，原本想以此阻止极右翼势力的扩张，但最终适得其反，导致出现悬浮议会，少数派政府因此受极右翼政党国民联盟摆布。\n不过，国民联盟认为自己已在预算谈判中取得多项成果，因此无须弹劾政府，也就没有继续在国会中施压。\n据法国媒体报道，为换取国民联盟在不信任投票中放行，勒科尔尼政府在编制预算时对国民联盟作出养老金等方面的让步。\n国民联盟领导人、法国极右翼领袖勒庞早前称：“一项糟糕的预算胜过没有预算。”\n勒庞着眼于明年大选，目前在民调中领先。\n据法媒报道，2027年社会保障预算案和国家预算案最终通过后，会提交宪法委员会审查，可能在12月31日前正式颁布。\n法国是欧元区第二大经济体，但近年来面临日益严峻的公共财政压力，亟须削减财政赤字。\n法国公共债务目前已占国内生产总值（GDP）的 120%左右，位于欧元区最高水平之列，且远高于欧盟60%的上限。\n近几个月，法国还爆发全国范围抗议活动，示威者抗议生活费飙升，要求政府增加教育支出。",
+          "link": "https://www.zaobao.com.sg/news/world/story20261219-10177228",
+          "publishedOn": "2026-12-19T00:15:12.000Z",
+          "wordCount": 616,
+          "title": "法国政府2027年社保和国家预算案获国会通过",
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/132568de06979a907707df3d069d097026164fca777bd6732ae8d40579ed5b25"
+        },
+        {
+          "id": "https://www.zaobao.com.sg/news/world/story20261219-10177187",
+          "author": "联合早报",
+          "description": "美国总统特朗普恫言，除非韩国为美军驻留承担更多费用，并消除对美国的贸易顺差，否则美国就从韩国撤军。\n路透社报道，特朗普星期五（12月18日）在海湖庄园与韩国总统李在明举行双边会晤前，发出上述警告。此举加大了美国对韩国这一关键盟友的施压力度。\n特朗普告诉记者：“我们正在商讨一项协议，既能让我们的军队留在韩国，又能让各方都满意。我们在那里驻扎了4万5000名士兵，却什么也得不到，这不公平。” \n这番言论呼应特朗普长期以来的要求，他多次强调，美国的盟友应承担更多美军驻军费用。\n特朗普还将驻韩美军的未来直接与贸易问题挂钩，指美国对韩国存在900亿美元（约1172亿新元）的贸易逆差，并称华盛顿实际上是在为韩国提供“免费军事保护”。",
+          "link": "https://www.zaobao.com.sg/news/world/story20261219-10177187",
+          "publishedOn": "2026-12-18T23:23:00.000Z",
+          "wordCount": 601,
+          "title": "特朗普：若韩方不承担更多费用 美军就撤出韩国",
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/7e8ed5119e205744fbe4c184d282642257c19d8983c2ce32d98121b8670d474b"
+        },
+        {
+          "id": "https://www.zaobao.com.sg/news/world/story20261219-10177176",
+          "author": "联合早报",
+          "description": "美国总统特朗普说，他与朝鲜领导人金正恩可能在明年安排会晤。\n路透社报道，特朗普星期五（12月18日）与韩国总统李在明会晤前告诉记者：“我与金正恩的关系非常好，这是很好的事情，也是非常积极的事情。我想，明年某个时候应该会安排一次会晤。” \n特朗普还说，他希望韩国能与朝鲜对话。\n本届总统任期内，特朗普一直寻求重启与金正恩的对话。特朗普首次执政期间，两人曾会晤过三次。\n特朗普曾多次称朝鲜为核国家。他8月表明，朝鲜拥有57枚威力巨大的核武器。\n本周早些时候，特朗普在迈阿密主持二十国集团（G20）峰会期间与中国国家主席习近平共进晚餐。\n他星期三（16日）告诉记者，当时他与习近平曾非常简短地谈及朝鲜问题，但这并非谈话的主要议题。",
+          "link": "https://www.zaobao.com.sg/news/world/story20261219-10177176",
+          "publishedOn": "2026-12-18T23:02:17.000Z",
+          "wordCount": 606,
+          "title": "特朗普：明年或与朝鲜领导人金正恩会晤",
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/f7ee9a07a7c4471f7ae1eef64c5ad531a2370b38a9243108c1432b839d1ea31f"
+        },
         {
           "id": "https://www.zaobao.com.sg/news/world/story20261219-10176885",
           "author": "联合早报",
@@ -277,86 +357,6 @@
           "wordCount": 625,
           "title": "印度称加拿大承诺未来15年投资2500亿美元",
           "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/377e80f4825c27a3da39ac0fdfdc95f6f7cd797a48c80d3e4b8f032d9f575aea"
-        },
-        {
-          "id": "https://www.zaobao.com.sg/news/world/story20261218-10175697",
-          "author": "联合早报",
-          "description": "因欺诈投资者而被判入狱超过11年的美国血液检测公司Theranos创办人兼前首席执行长霍姆斯，向法院提出撤销刑罚的动议，指联邦检察官隐瞒对她的辩护至关重要的证据。\n法新社报道，霍姆斯（Elizabeth Holmes）星期四（12月17日）向美国加利福尼亚州北区联邦地区法院提交动议，称近日发现一批关键数据，而检方此前一再向法院及她本人谎称，这些数据无法取得、已经遗失，甚至已被Theranos销毁。\n法庭文件指出，一个第三方云端文件共享平台保存了多达17.9太字节（TB）的数据，包含超过1300万份文件，但负责此案的联邦检察官涉嫌隐瞒这些证据。\n文件也指控检方在审讯期间仅针对七次失败的检测提供证词，而Theranos在涉案期间实际上进行了800万次检测。\n霍姆斯同日在社媒发表声明，坚称自己无罪。“我拒绝承认自己没有犯下的罪行。” \n她说：“检察官告诉陪审团，我向投资者发表的言论具有欺诈性质，因为他们声称这项技术从未奏效。他们也告诉法院，我们的数据已经遗失或被销毁。时至今日，我仍相信我们的发明是有效的，而且Theranos保存了相关数据。” \n近期上映的一部关于霍姆斯的三小时纪录片《You Can See Everything》引起广泛关注，票房表现也优于一般纪录片。影片深入探讨她被定罪后的生活及婚姻。\n霍姆斯曾以号称具有革命性的血液检测技术吸引投资者，成为硅谷备受瞩目的创业明星。她于2022年1月被裁定四项欺诈重罪成立，同年被判监禁超过11年。",
-          "link": "https://www.zaobao.com.sg/news/world/story20261218-10175697",
-          "publishedOn": "2026-12-18T10:57:03.000Z",
-          "wordCount": 619,
-          "title": "硅谷前女富豪霍姆斯坚称无罪 指控美国检方隐瞒关键数据",
-          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/09381c8a294037f6b9bdd3da09d3bd5e0282723ead365bee6bb96de73d13aa7a"
-        },
-        {
-          "id": "https://www.zaobao.com.sg/news/world/story20261218-10175592",
-          "author": "联合早报",
-          "description": "（悉尼/惠灵顿综合电）澳大利亚皇家委员会星期五（12月18日）公布去年12月悉尼邦迪海滩枪击案的调查报告，认为并无合理依据证明情报失误导致袭击，但澳洲犹太人仍面临“重大且持续”的反犹威胁。 \n去年12月14日，一对父子在悉尼邦迪海滩的犹太光明节活动上开枪，造成15人死亡，数十人受伤。死者包括一名10岁女孩和多名年迈的大屠杀幸存者在内。一名受伤的老妇上月因并发症去世，使死亡人数增至16人。 \n澳洲总理阿尔巴尼斯随后下令成立皇家委员会，调查这起袭击事件与相关情况，以及澳洲的反犹太主义问题，并探讨可以采取哪些措施强化社会凝聚力。 \n报告共提出74项建议，包括要求全澳警方建立武装快速反应能力和接受反犹培训、建议高校禁止抗议营地，并指出新南威尔士州警方在涉案枪手获发枪支执照上存在流程缺陷等，呼吁加强社媒监管。\n报告同时点名科技巨头，称社媒普遍存在“令人发指的反犹太主义辱骂”，并指Meta放宽内容下架政策，其境外审核团队对极端反犹内容容忍度偏高。 \n阿尔巴尼斯说，政府原则上会采纳所有建议，并宣布向澳洲情报机构增拨3亿1000万澳元（约2亿6090万新元）。他说：“我们必须成为一个既能让犹太裔澳洲人得到安全保障，又能感到安心的国家。” \n新南威尔士州州长柯民思（Chris Minns）也表明，接受调查结果和建议。他说：“在发放枪支许可证方面存在重大疏漏，我们必须为此承担责任。” \n新州已针对报告中的几项建议采取了相关措施，包括在枪支登记处部署情报分析员，以及组建一个配备长管枪支的警方武装快速反应指挥部等。\n报告称，新州的这一模式应在澳洲各地推广。\n不过，澳洲反对党领袖泰勒驳斥了调查报告中关于情报机构无法阻止这次袭击的说法。他说：“报告中没有任何建议提到回教极端主义……我也不接受，在事发前无法采取更多措施来降低袭击发生可能性的说法。” \n犹太社区领导人则说，他们将花时间考虑报告的结论，但指出报告显示澳洲社会的各个领域都需要采取行动，而且“要扭转反犹太主义抬头之势，需要更广泛的文化变革”。",
-          "link": "https://www.zaobao.com.sg/news/world/story20261218-10175592",
-          "publishedOn": "2026-12-18T10:40:48.000Z",
-          "wordCount": 635,
-          "title": "澳洲邦迪海滩枪击案调查报告：犹太社群仍面临持续威胁",
-          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/c8b1f80770aca0758cb10cbf59b02f4c5e28f9fe8e0694e4fc46e9698b8ca15a"
-        },
-        {
-          "id": "https://www.zaobao.com.sg/news/world/story20261218-10175187",
-          "author": "联合早报",
-          "description": "英国首相伯纳姆计划废除国会上议院，以民选参议院取而代之。他表明将与英国国王查尔斯三世及各政党合作，推动这项改革。这可能是英国数百年来最重大的宪政改革之一。 \n路透社报道，伯纳姆星期四（12月17日）出人意料地宣布改革计划后，白金汉宫罕见地就政府政策表态，指王室将与政府就此展开磋商。\n伯纳姆星期五（18日）接受英国广播公司（BBC）采访时透露，初步设想是将新参议院的议席数量减至现有上议院约800席的一半。\n他说：“我希望与其他政党展开磋商。我们会谨慎行事。” \n他也表明将与白金汉宫密切合作，并充分考虑王室的关切。\n白金汉宫发言人此前说，与政府的磋商将涉及国会两院未来的关系，以及如何保留上议院在议员经验和立法审查方面的现有优势。\n英国主要反对党保守党则批评伯纳姆的计划是“肆意破坏宪政制度”。 \n英国上议院是全球规模第二大的立法机构，仅次于中国全国人民代表大会，其议员并非经民选产生。\n数十年来，英国多名政治人物批评上议院已不合时宜，并呼吁进行全面改革，但由于各方始终无法就替代机制达成共识，改革计划一直停滞不前。",
-          "link": "https://www.zaobao.com.sg/news/world/story20261218-10175187",
-          "publishedOn": "2026-12-18T09:41:54.000Z",
-          "wordCount": 617,
-          "title": "英首相拟废除上议院 白金汉宫罕见就政府政策表态",
-          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/030ce150298a3ace97dd4870199aaaa49ba5417be9a6b31d45f6d27a2ad03dfa"
-        },
-        {
-          "id": "https://www.zaobao.com.sg/news/world/story20261218-10174977",
-          "author": "联合早报",
-          "description": "日本政府正式通过新版“安保三文件”，大幅增加未来五年的防卫预算，着力增强持续作战能力，并将研究是否引进核动力潜艇。不过，备受关注的“无核三原则”维持不变。 \n综合法新社和新华社报道，日本首相高市早苗领导的内阁星期五（12月18日）批准新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》。这三份文件上一次修订是在2022年，高市早苗此前承诺将修订工作提前一年完成。 \n新版文件明确日本未来10年的防卫政策方向，并将2027至2031财年的防卫预算总额定为约66.3万亿日元（约5347亿新元），较现行五年计划的43万亿日元增加逾五成。\n新版《国家安全保障战略》指出：“此次修订源于强烈的危机感。在迅速变化的世界中，2022年制定的战略已无法保障日本的国家利益。” \n日本近年来面对中国、朝鲜和俄罗斯不断增强军事实力，以及与这些国家关系趋紧的局面，持续扩大防卫开支及加强区域安全合作。\n新版文件也强调运用人工智能（AI）和无人系统，以适应俄乌战争爆发以来出现的新型作战方式。 \n日本政府将就是否引进核动力潜艇展开研究，争取在2027财年内得出结论。根据新版《防卫力量整备计划》，日本计划建造可垂直发射远程导弹的新型潜艇。\n日本国内对引进核动力潜艇仍存在争议。反对者认为，此举不仅耗资庞大，也可能有违日本仅将核能用于和平目的的原则。\n此前有报道称，日本可能修改1967年确立的“不制造、不拥有、不引进核武器”的无核三原则，允许搭载核武器的美国舰艇进入日本港口或领海，但新版文件并未修改这项政策。\n新版《国家安全保障战略》强调：“作为一个爱好和平的国家，日本将坚定奉行专守防卫政策，不会成为对其他国家构成威胁的军事大国。”",
-          "link": "https://www.zaobao.com.sg/news/world/story20261218-10174977",
-          "publishedOn": "2026-12-18T09:19:48.000Z",
-          "wordCount": 630,
-          "title": "日本修订国家安保战略 谋求增强持续作战能力",
-          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/871362efcb71ccff899775b3e5faebd4509c5b22c2b8c5dde0ccca2bfde2b792"
-        },
-        {
-          "id": "https://www.zaobao.com.sg/news/world/story20261218-10174771",
-          "author": "联合早报",
-          "description": "美国商务部长卢特尼克透露，商务部正在起草新规，要求晶片制造商在晶片中安装定位追踪软件，一旦发现晶片流入中国，企业就须将晶片停用。 \n路透社报道，卢特尼克星期四（12月17日）出席美国参议院银行委员会听证会时说：“我预计未来几周内将出台一项规定，要求晶片制造商在晶片中安装位置验证软件。” \n美国商务部拟出台新规之际，英伟达正深陷涉及国家安全的丑闻。此前有消息指大量英伟达人工智能（AI）晶片被走私到中国，英伟达首席执行长黄仁勋也承认与涉嫌将晶片转运至中国的新加坡云端服务商超速国际（Megaspeed）前高管黄乐有婚外情。 \n参议院银行委员会听证会聚焦英伟达丑闻，议员纷纷质询卢特尼克，要求他解释商务部为何未采取足够措施遏制人工智能晶片走私到中国。\n美国前官员、国家安全及中美科技竞争问题专家麦奎尔认为，美国商务部确实应该强制企业对人工智能晶片进行定位追踪，但他也提醒，这项技术未必完全可靠，不能取代旨在防止大量晶片流入不可信赖的企业手中的出口管制措施。 \n他说：“如果这项技术无法确保万无一失，我们就不应该把所有希望寄托在晶片追踪技术上，而必须辅以其他措施。” \n英伟达近日宣布，将要求部分美国境外客户使用相关技术，验证晶片的身份及所在位置。美国国会自去年以来推动的晶片追踪立法，近几周也取得新进展。\n英伟达去年12月透露，公司正在研发可识别晶片在哪个国家运行的位置验证技术。这项功能当时被设计为供客户自行选择安装的软件，利用图形处理器（GPU）内置的机密计算（confidential computing）功能来实现位置验证。 \n中国外交部星期五（18日）回应有关拟议新规的提问时说，中方在美国对华晶片出口问题上的立场是一贯的，但未进一步说明。\n中国此前多次敦促美国停止将经贸和科技问题政治化，以及滥用出口管制措施。",
-          "link": "https://www.zaobao.com.sg/news/world/story20261218-10174771",
-          "publishedOn": "2026-12-18T08:46:24.000Z",
-          "wordCount": 639,
-          "title": "美国拟强制晶片商安装定位软件 晶片流入中国须停用",
-          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/2bc2f87dd3cf0a0dbe9addbfa9ca16019941383a46b6594816fde8325377c9ce"
-        },
-        {
-          "id": "https://www.zaobao.com.sg/news/world/story20261218-10174350",
-          "author": "联合早报",
-          "description": "印度东部煤矿爆炸事故的死亡人数星期五增至42人。 \n路透社报道，事故发生至今已六天，搜救人员仍面对井下有毒气体及潜在火患等重重挑战，找到生还者的希望越来越渺茫。\n印度西孟加拉邦的奇纳库里三号煤矿星期天（12月13日）发生爆炸，造成一人当场死亡，近60名矿工一度下落不明。搜救人员至今已找到另外41具遗体，其中六具是星期五（18日）发现的。\n当局说，矿井深处充斥一氧化碳和甲烷等致命气体，也存在再次发生爆炸及火灾的风险，导致搜救工作难以推进。\n负责指挥搜救行动的巴塔查尔吉星期四（17日）告诉记者，爆炸造成井下设施严重损毁，通风系统完全瘫痪，煤炭燃烧释放的大量一氧化碳也大大降低了受困矿工的生还概率。\n搜救人员估计，可能还需要多达五天才能抵达矿井最深处。\n随着更多遇难者遗体被发现，不少在现场等候消息的家属悲痛落泪，一些人已放弃找到生还者的希望。\n一名受困矿工的亲属说：“没有人活着出来，我们怎么还能保持乐观？现在唯一的期盼，就是能寻获他的遗体并交还给我们。” \n由于寻获的遗体已严重腐坏，无法凭外貌辨认身份，当局正通过脱氧核糖核酸（DNA）检测等方式确认死者身份。\n印度矿难死亡人数自2022年以来增至近三倍，促使工会和专家呼吁停止让私人企业经营国有煤矿。\n若所有受困矿工均罹难，这将是印度自1995年一场造成64名矿工死亡的煤矿水灾以来，最严重的煤矿事故。",
-          "link": "https://www.zaobao.com.sg/news/world/story20261218-10174350",
-          "publishedOn": "2026-12-18T07:57:50.000Z",
-          "wordCount": 618,
-          "title": "印度煤矿爆炸死亡人数增至42人",
-          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/5ec61eda44af99987922d1c0d334a3731b55ae30dc8cee0043b318dc67c7f734"
-        },
-        {
-          "id": "https://www.zaobao.com.sg/news/world/story20261218-10149556",
-          "author": "联合早报",
-          "description": "对习惯在社交媒体记录生活的Z世代而言，结束一段恋情不仅意味着情感告别，更是一场棘手的“数码善后”。\n年轻人在恋爱时往往“步步为营”，先借鲜花或背影照含蓄暗示有伴侣，再上传合照正式公开关系；然而，一旦感情画上句点，何时撤下合照、是否应该取消关注，以及如何让外界知晓自己恢复单身，却缺乏一套公认的社交礼仪。\n美国有线电视新闻网（CNN）报道，美国亚利桑那州立大学关系与科技实验室主任沙拉比（Liesel Sharabi）指出，在社媒时代，公开恋情的对象早已不限于身边的亲友，而是涵盖所有浏览过相关帖文的网民。因此，当一段关系告终，分手本身也极易演变为受人瞩目的公开事件。\n如何处置过往的甜蜜痕迹，往往令当事人陷入两难。\n一名24岁的芝加哥女子结束八个月恋情后，社交账号仍留满前男友的身影。她起初迟迟不愿删照，担心此举会让分手的现实显得过于残酷；但考虑到日后重返约会市场，又忧虑这些合照会让潜在对象误以为她仍有伴侣。\n此外，双方清理社媒痕迹的步调不一，也可能造成二次伤害。一名22岁的洛杉矶女子原打算待数周后再从容处理旧照，却发现前男友分手后便迅速删照，令她倍感不适，最终只好跟着撤下照片。\n洛杉矶伴侣治疗师奥布赖恩（Ann O’Brien）建议，只要不涉及人身安全顾虑，双方不妨事先沟通，商定如何处理网上的共同印记，并给予彼此时间向亲友交代。倘若认为有必要对外说明，措辞应保持简短、中立，切忌在情绪激动时发文指责对方。\n除了“如何公开”，分手后的另一道难关在于难以克制查看前任动态的冲动。\n加拿大麦克马斯特大学社会心理学副教授马歇尔（Tara Marshall）分析，无论当事人是主动搜寻，还是在浏览页面时偶然刷到前任近况，都容易诱发嫉妒与负面情绪，令人陷入“对方是否仍在意自己”的反复揣测。她指出，善用静音、取消关注或封锁功能，有助切断这类情绪刺激。\n至于两人的合照，受访治疗师认为当事人不必急于永久删除，可先选择封存或隐藏，待情绪逐步沉淀后，再从长计议如何处置这些共同回忆。\n在逐步走出情伤后，不少年轻人会通过增加自拍、旅游及朋友聚会的帖文，向外界传递迈向新生活的信号。不过，奥布赖恩提醒，在重新活跃于社媒平台前，应先照顾好自己在现实生活中的情绪，切勿将网上的点赞数与关注度，当作衡量自我价值的标尺。",
-          "link": "https://www.zaobao.com.sg/news/world/story20261218-10149556",
-          "publishedOn": "2026-12-18T07:29:48.000Z",
-          "wordCount": 619,
-          "title": "从公开恋情到宣布单身 Z世代如何在网上告别前任",
-          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/bf43254d59a9d7b8f66622fbb30bdf813ad0134b6ecf2789cdd9ce133f4c0678"
-        },
-        {
-          "id": "https://www.zaobao.com.sg/news/world/story20261218-10172661",
-          "author": "联合早报",
-          "description": "人工智能（AI）公司Anthropic为Claude增加更多语音功能，让用户可在电脑上跨应用口述输入文字，并通过手机进行双人实时语音翻译。\n路透社报道，Anthropic星期四（12月17日）宣布，名为“quick write”的新工具已在Claude桌面应用开放测试，用户可在电脑上几乎任何应用中口述输入文字、编辑内容及草拟回复。\n公司说，工具仅在用户按住快捷键时收音，不储存音频，但用户请求及整理后的口述内容会以文本形式保存。\n实时翻译功能也已推出测试版。两人可共用一部手机，由Claude把双方的对话翻译成对方的语言，并以语音朗读。\nAnthropic同时将语音输入支持的语言从23种增至60种，语音模式则从15种增至50种。用户也可通过语音模式，要求Claude制作幻灯片或更新电子表格。\n另据路透社16日引述知情人士报道，Anthropic正洽谈筹集约170亿美元（约221亿新元），用于采购英伟达晶片，相关安排属于英伟达规模达5000亿美元的融资平台。",
-          "link": "https://www.zaobao.com.sg/news/world/story20261218-10172661",
-          "publishedOn": "2026-12-18T07:04:56.000Z",
-          "wordCount": 603,
-          "title": "Anthropic扩展Claude语音功能 推出实时翻译测试版",
-          "imageUrl": "https://cassette.sphdigital.com.sg/image/zaobao/59cc49b6192c157388f96dfadfec5c4b74a31643ea0daeb0634a8408f59250c2"
         }
       ]
     },
@@ -366,12 +366,82 @@
       "siteUrl": "https://techcrunch.com/",
       "articles": [
         {
+          "id": "https://techcrunch.com/?p=3199956",
+          "author": "Zack Whittaker",
+          "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+          "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+          "publishedOn": "2026-12-19T02:45:00.000Z",
+          "wordCount": 4470,
+          "title": "Cybersecurity leaders are not alright",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/office-window-187783642.jpg?resize=1200,819"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201628",
+          "author": "Connie Loizos",
+          "description": "The dire wolf story is coming apart.",
+          "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+          "publishedOn": "2026-12-19T01:10:18.000Z",
+          "wordCount": 3317,
+          "title": "What Colossal didn’t say about its dire wolves",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/04/BenLamm_DW.jpg?resize=1200,903"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201166",
+          "author": "Julie Bort",
+          "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+          "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "publishedOn": "2026-12-18T23:43:27.000Z",
+          "wordCount": 3398,
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201216",
+          "author": "Connie Loizos",
+          "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+          "link": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+          "publishedOn": "2026-12-18T22:30:13.000Z",
+          "wordCount": 3833,
+          "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/07/GettyImages-1957635505.jpg?resize=1200,675"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201173",
+          "author": "Sarah Perez",
+          "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "publishedOn": "2026-12-18T22:19:44.000Z",
+          "wordCount": 3243,
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201329",
+          "author": "Rebecca Bellan",
+          "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+          "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "publishedOn": "2026-12-18T20:48:26.000Z",
+          "wordCount": 3945,
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201175",
+          "author": "TechCrunch Events",
+          "description": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+          "link": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+          "publishedOn": "2026-12-18T19:29:10.000Z",
+          "wordCount": 3578,
+          "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/10/55592280883_eb4cee0d80_k.jpg?resize=1200,800"
+        },
+        {
           "id": "https://techcrunch.com/?p=3201054",
           "author": "Sarah Perez",
           "description": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
           "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
           "publishedOn": "2026-12-18T17:04:15.000Z",
-          "wordCount": 3321,
+          "wordCount": 3421,
           "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800"
         },
@@ -381,7 +451,7 @@
           "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
           "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
           "publishedOn": "2026-12-18T16:00:00.000Z",
-          "wordCount": 3000,
+          "wordCount": 3048,
           "title": "OpenAI adds live video chat to ChatGPT",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
         },
@@ -391,7 +461,7 @@
           "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
           "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
           "publishedOn": "2026-12-18T01:32:25.000Z",
-          "wordCount": 3492,
+          "wordCount": 3465,
           "title": "Thinking Machines launches its real-time AI model in limited preview",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
         },
@@ -401,7 +471,7 @@
           "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
           "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
           "publishedOn": "2026-12-18T01:02:00.000Z",
-          "wordCount": 3608,
+          "wordCount": 3656,
           "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
         },
@@ -418,10 +488,10 @@
         {
           "id": "https://techcrunch.com/?p=3200768",
           "author": "Amanda Silberling",
-          "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+          "description": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
           "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
           "publishedOn": "2026-12-17T22:16:36.000Z",
-          "wordCount": 3376,
+          "wordCount": 3384,
           "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/03/grok-getty.jpg?resize=1200,800"
         },
@@ -431,7 +501,7 @@
           "description": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
           "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
           "publishedOn": "2026-12-17T21:03:48.000Z",
-          "wordCount": 3260,
+          "wordCount": 3309,
           "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/03/2023_03_03_ScoutMotors_SCplant.jpg?resize=1200,675"
         },
@@ -441,38 +511,38 @@
           "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
           "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
           "publishedOn": "2026-12-17T20:58:38.000Z",
-          "wordCount": 3293,
+          "wordCount": 3342,
           "title": "Mercor acknowledges customers paused projects after security incident",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/mercor.jpg?resize=1200,800"
         },
         {
           "id": "https://techcrunch.com/?p=3200603",
           "author": "Amanda Silberling",
-          "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+          "description": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
           "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
           "publishedOn": "2026-12-17T20:52:29.000Z",
-          "wordCount": 3571,
+          "wordCount": 3547,
           "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
         },
         {
           "id": "https://techcrunch.com/?p=3200578",
           "author": "Julie Bort",
-          "description": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+          "description": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
           "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
           "publishedOn": "2026-12-17T19:55:41.000Z",
-          "wordCount": 3419,
+          "wordCount": 3389,
           "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
         },
         {
           "id": "https://techcrunch.com/?p=3199724",
           "author": "Tim Fernholz",
-          "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
+          "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]",
           "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
           "publishedOn": "2026-12-17T19:30:32.000Z",
-          "wordCount": 3477,
-          "title": "Small pipes could be a big business—if Autofac can automate it",
+          "wordCount": 3498,
+          "title": "Small pipes could be a big business — if Autofac can automate it",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
         },
         {
@@ -481,7 +551,7 @@
           "description": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
           "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
           "publishedOn": "2026-12-17T19:01:29.000Z",
-          "wordCount": 3002,
+          "wordCount": 3014,
           "title": "Google Finance lands on iPhone with a dedicated iOS app",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632"
         },
@@ -491,79 +561,9 @@
           "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
           "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
           "publishedOn": "2026-12-17T18:29:37.000Z",
-          "wordCount": 3529,
-          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "wordCount": 3505,
+          "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800"
-        },
-        {
-          "id": "https://techcrunch.com/?p=3200528",
-          "author": "Sarah Perez",
-          "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-          "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-          "publishedOn": "2026-12-17T18:09:35.000Z",
-          "wordCount": 3231,
-          "title": "Lovable now lets you vibe-code native iOS and Android apps",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
-        },
-        {
-          "id": "https://techcrunch.com/?p=3200570",
-          "author": "Russell Brandom",
-          "description": "The same model powering Muse's voice interactions is now available to developers.",
-          "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-          "publishedOn": "2026-12-17T18:00:31.000Z",
-          "wordCount": 2989,
-          "title": "Meta’s Muse wants to be the voice of your app",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
-        },
-        {
-          "id": "https://techcrunch.com/?p=3200560",
-          "author": "Ivan Mehta",
-          "description": "Claude can also now live translate a conversation with another person",
-          "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-          "publishedOn": "2026-12-17T18:00:08.000Z",
-          "wordCount": 3140,
-          "title": "Claude will now let you trigger tasks and write emails by voice",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675"
-        },
-        {
-          "id": "https://techcrunch.com/?p=3200536",
-          "author": "Tim Fernholz",
-          "description": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-          "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-          "publishedOn": "2026-12-17T17:42:57.000Z",
-          "wordCount": 3405,
-          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
-        },
-        {
-          "id": "https://techcrunch.com/?p=3200443",
-          "author": "Ivan Mehta",
-          "description": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
-          "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
-          "publishedOn": "2026-12-17T17:30:00.000Z",
-          "wordCount": 3266,
-          "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Suno_Spin_Presskit_Hero.jpg?resize=1200,675"
-        },
-        {
-          "id": "https://techcrunch.com/?p=3196575",
-          "author": "Sarah Perez",
-          "description": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
-          "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
-          "publishedOn": "2026-12-17T17:00:00.000Z",
-          "wordCount": 3589,
-          "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/7pool-sign-in-with-photos.png?resize=1200,675"
-        },
-        {
-          "id": "https://techcrunch.com/?p=3200252",
-          "author": "Ivan Mehta",
-          "description": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-          "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-          "publishedOn": "2026-12-17T17:00:00.000Z",
-          "wordCount": 3237,
-          "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675"
         }
       ]
     },
@@ -578,6 +578,26 @@
       "feedUrl": "http://cn.nytimes.com/rss/news.xml",
       "siteUrl": "https://cn.nytimes.com",
       "articles": [
+        {
+          "id": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/",
+          "author": "LIAM STACK",
+          "description": "数百名悼念者聚集在布鲁克林参加梁杰财的葬礼。现场气氛肃穆而悲伤。他的移民经历和遭遇引发人们的共鸣，人群中多次响起“我们都是Jacky”的呼声。\n\n                    \nLexi Parra/The New York Times\n                    \n本月在地铁上遭暴力袭击后不幸身亡的梁杰财于周五安葬。",
+          "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/?utm_source=RSS",
+          "publishedOn": "2026-12-19T01:08:15.000Z",
+          "wordCount": 245,
+          "title": "“我们都是Jacky”：纽约人在悲痛与愤怒中送别梁杰财",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-articleLarge.jpg"
+        },
+        {
+          "id": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/",
+          "author": "CAITLYN FREEMAN,LEXI PARRA",
+          "description": "大批民众前来悼念，纽约市长和纽约州长等官员出席。市长马姆达尼在葬礼上致悼词，他形容梁杰财是一名努力打拼的移民，他身上体现了无数移民追求美好生活的梦想。\n\n                    \nLexi Parra/The New York Times",
+          "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/?utm_source=RSS",
+          "publishedOn": "2026-12-18T23:11:44.000Z",
+          "wordCount": 229,
+          "title": "现场图集：梁杰财葬礼在纽约举行",
+          "imageUrl": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-visual-promo/18met-funeral-visual-06-lkcm-articleLarge.jpg"
+        },
         {
           "id": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/",
           "author": "STEVE LOHR",
@@ -757,26 +777,6 @@
           "wordCount": 232,
           "title": "英伟达丑闻和AI竞赛破坏特朗普推动对华缓和的努力",
           "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-china-zftk/15dc-g20-china-zftk-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/business/20261215/china-retail-sales-slump/",
-          "author": "MURPHY ZHAO,艾莎",
-          "description": "数据显示，11月社会消费品零售总额同比仅增长0.5%，低于预期。这反映出中国经济的日益分化，出口继续高涨的同时，国内经济持续疲软，政府提振内需的努力效果减弱。\n\n                    \nThe New York Times\n                    \n预计中国将再次录得创纪录的贸易顺差，但国内经济持续疲软。",
-          "link": "https://cn.nytimes.com/business/20261215/china-retail-sales-slump/?utm_source=RSS",
-          "publishedOn": "2026-12-15T04:41:34.000Z",
-          "wordCount": 226,
-          "title": "“双11”也不再买买买，中国国内消费持续低迷",
-          "imageUrl": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-china-retail-sales-hbqf/15biz-china-retail-sales-hbqf-articleLarge.jpg"
-        },
-        {
-          "id": "https://cn.nytimes.com/opinion/20261215/jacky-liang-subway-murder-nyc/",
-          "author": "王乾",
-          "description": "如果美国仍然依赖我们的食物和劳动，却不将我们视为普通美国人、尊重我们作为人的尊严，这样的暴力就会一再发生，亚裔也将继续被物化。\n\n                    \nSeth Wenig/Associated Press",
-          "link": "https://cn.nytimes.com/opinion/20261215/jacky-liang-subway-murder-nyc/?utm_source=RSS",
-          "publishedOn": "2026-12-14T17:50:31.000Z",
-          "wordCount": 226,
-          "title": "梁杰财案与亚裔受到的非人化对待",
-          "imageUrl": "https://static01.nyt.com/images/2026/12/12/multimedia/11wang-khbw/11wang-khbw-videoLarge-v3.jpg"
         }
       ]
     },
@@ -785,6 +785,26 @@
       "feedUrl": "https://plink.anyfeeder.com/weixin/lifeweek",
       "siteUrl": "http://weixin.sogou.com/weixin?type=1&s_from=input&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A",
       "articles": [
+        {
+          "id": "c7e24c1f34ae1275687530319932c34a",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E5%BD%93%E6%88%91%E4%BB%AC%E8%BF%99%E4%B8%80%E4%BB%A3%E4%BA%BA%EF%BC%8C%E5%BC%80%E5%A7%8B%E5%8E%BB%E5%B1%B1%E5%A7%86%E5%8A%9E%E5%B9%B4%E8%B4%A7",
+          "publishedOn": "2026-12-18T13:00:00.000Z",
+          "wordCount": 1,
+          "title": "当我们这一代人，开始去山姆办年货",
+          "imageUrl": null
+        },
+        {
+          "id": "c5f40c43abbb20e15cf634b08b699aed",
+          "author": null,
+          "description": "",
+          "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E8%BF%99%E4%B8%AA%E6%83%8A%E8%89%B3%E5%85%A8%E7%90%83%E7%9A%84%E4%B8%AD%E5%9B%BD%E7%88%86%E6%AC%BE%EF%BC%8C%E4%BC%9A%E6%98%AF%E4%B8%8B%E4%B8%80%E4%B8%AA%E3%80%8A%E9%BB%91%E7%A5%9E%E8%AF%9D%EF%BC%9A%E6%82%9F%E7%A9%BA%E3%80%8B%E5%90%97%EF%BC%9F",
+          "publishedOn": "2026-12-18T13:00:00.000Z",
+          "wordCount": 1,
+          "title": "这个惊艳全球的中国爆款，会是下一个《黑神话：悟空》吗？",
+          "imageUrl": null
+        },
         {
           "id": "a539481df452aadb4914f5a4b0720ef6",
           "author": null,
@@ -813,26 +833,6 @@
           "publishedOn": "2026-12-18T04:00:00.000Z",
           "wordCount": 1,
           "title": "从三甲医院辞职后，31岁医学女博士决定去送外卖",
-          "imageUrl": null
-        },
-        {
-          "id": "ee0d1eb9a90c09143d452278e572fac5",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E5%AF%86%E7%A0%81%E5%86%B2%E5%87%BB%E5%B8%AD%E5%8D%B7%E5%85%A8%E7%90%83%EF%BC%8C%E6%99%AE%E9%80%9A%E4%BA%BA%E7%9A%84%E9%93%B6%E8%A1%8C%E8%B4%A6%E6%88%B7%E5%8D%B1%E4%BA%86%E5%90%97%EF%BC%9F",
-          "publishedOn": "2026-12-18T04:00:00.000Z",
-          "wordCount": 1,
-          "title": "密码冲击席卷全球，普通人的银行账户危了吗？",
-          "imageUrl": null
-        },
-        {
-          "id": "da75620fa73e93cb650a556d6bcddf40",
-          "author": null,
-          "description": "",
-          "link": "http://weixin.sogou.com/weixin?type=2&query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E4%BA%BA%E5%88%B0%E4%B8%AD%E5%B9%B4%EF%BC%8C%E6%9C%80%E9%AB%98%E7%BA%A7%E7%9A%84%E6%B8%85%E9%86%92%EF%BC%8C%E6%98%AF%E6%8E%A5%E7%BA%B3%E6%97%A0%E5%B8%B8",
-          "publishedOn": "2026-12-17T13:00:00.000Z",
-          "wordCount": 1,
-          "title": "人到中年，最高级的清醒，是接纳无常",
           "imageUrl": null
         }
       ]
@@ -900,12 +900,32 @@
       "siteUrl": "https://www.wired.com",
       "articles": [
         {
+          "id": "6b2594fb442f1ff617e8387b",
+          "author": "Kate Knibbs",
+          "description": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
+          "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+          "publishedOn": "2026-12-18T23:41:56.000Z",
+          "wordCount": 25365,
+          "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+          "imageUrl": "https://media.wired.com/photos/6b2597d075b2b3fa1386b2af/191:100/w_1280,c_limit/GettyImages-2273039583.jpg"
+        },
+        {
+          "id": "6b1ace242f796ce1179cdf3f",
+          "author": "Gear Team",
+          "description": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch.",
+          "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+          "publishedOn": "2026-12-18T22:30:00.000Z",
+          "wordCount": 27589,
+          "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+          "imageUrl": "https://media.wired.com/photos/6b1c31915b1e55c0e02358a6/191:100/w_1280,c_limit/Switch-to-Verizon-and-Get-Two-Free-Gadgets,-Plus-Powerful-AI.jpg"
+        },
+        {
           "id": "6b246ebacff1092349096c8f",
           "author": "Lauren Goode",
           "description": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
           "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
           "publishedOn": "2026-12-18T16:00:00.000Z",
-          "wordCount": 26282,
+          "wordCount": 26400,
           "title": "A Kill Switch for AI Chips Is a Security Nightmare",
           "imageUrl": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/191:100/w_1280,c_limit/Backchannel-Chips-Lutnick-Business-2309636392.jpg"
         },
@@ -915,7 +935,7 @@
           "description": "My least favorite chore is no longer a dreaded albatross thanks to this little machine.",
           "link": "https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/",
           "publishedOn": "2026-12-18T14:34:03.000Z",
-          "wordCount": 26889,
+          "wordCount": 27476,
           "title": "My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off",
           "imageUrl": "https://media.wired.com/photos/6b247c097c8bdb3b5dfb137c/191:100/w_1280,c_limit/The-Stick-Vacuum-I-Can't-Stop-Using-Is-On-Sale.jpg"
         },
@@ -925,7 +945,7 @@
           "description": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
           "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
           "publishedOn": "2026-12-18T12:00:00.000Z",
-          "wordCount": 28282,
+          "wordCount": 28309,
           "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
           "imageUrl": "https://media.wired.com/photos/6b21af7a788d566e3eca03ae/191:100/w_1280,c_limit/Duolingo-Mass-Exodus-Business.jpg"
         },
@@ -935,7 +955,7 @@
           "description": "I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.",
           "link": "https://www.wired.com/story/best-internet-and-cell-phone-bundles/",
           "publishedOn": "2026-12-18T11:30:00.000Z",
-          "wordCount": 29575,
+          "wordCount": 29985,
           "title": "The Best Internet and Cell Phone Bundles (2026)",
           "imageUrl": "https://media.wired.com/photos/6b2497adcaf557090d35fd36/191:100/w_1280,c_limit/The-Best-Internet-and-Cell-Phone-Bundles.jpg"
         },
@@ -945,7 +965,7 @@
           "description": "Sand and water have more in common than you may think.",
           "link": "https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis/",
           "publishedOn": "2026-12-18T11:30:00.000Z",
-          "wordCount": 26730,
+          "wordCount": 27034,
           "title": "The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert",
           "imageUrl": "https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/191:100/w_1280,c_limit/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg"
         },
@@ -955,7 +975,7 @@
           "description": "We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.",
           "link": "https://www.wired.com/story/best-gifts-under-25-2026/",
           "publishedOn": "2026-12-18T11:00:00.000Z",
-          "wordCount": 35957,
+          "wordCount": 35966,
           "title": "The Best Gifts Under $25 for Everyone on Your List (2026)",
           "imageUrl": "https://media.wired.com/photos/6ac027cfd5ba006200028110/191:100/w_1280,c_limit/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg"
         },
@@ -965,7 +985,7 @@
           "description": "The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.",
           "link": "https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/",
           "publishedOn": "2026-12-18T11:00:00.000Z",
-          "wordCount": 31970,
+          "wordCount": 32018,
           "title": "20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
           "imageUrl": "https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/191:100/w_1280,c_limit/Get-WIRED-TV-Culture.jpg"
         },
@@ -975,7 +995,7 @@
           "description": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
           "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
           "publishedOn": "2026-12-18T11:00:00.000Z",
-          "wordCount": 33178,
+          "wordCount": 33259,
           "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
           "imageUrl": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/191:100/w_1280,c_limit/Get-WIRED-Books-Culture.jpg"
         },
@@ -985,7 +1005,7 @@
           "description": "The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.",
           "link": "https://www.wired.com/story/the-20-most-wired-movies-of-all-time/",
           "publishedOn": "2026-12-18T11:00:00.000Z",
-          "wordCount": 32763,
+          "wordCount": 32837,
           "title": "What to Watch: The 20 Best Movies About Technology, AI, and Surveillance",
           "imageUrl": "https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/191:100/w_1280,c_limit/Get-WIRED-Movies-Culture.jpg"
         },
@@ -995,7 +1015,7 @@
           "description": "I tested the best electric bikes in every category, from commuters and mountain bikes to foldables and cruisers.",
           "link": "https://www.wired.com/gallery/best-electric-bikes/",
           "publishedOn": "2026-12-18T10:43:00.000Z",
-          "wordCount": 36777,
+          "wordCount": 36758,
           "title": "Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking",
           "imageUrl": "https://media.wired.com/photos/69d446d19190f3b9514cbfba/191:100/w_1280,c_limit/The-11-Best-Electric-Bikes-for-Every-Kind-of-Ride.jpg"
         },
@@ -1005,7 +1025,7 @@
           "description": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
           "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
           "publishedOn": "2026-12-18T10:30:00.000Z",
-          "wordCount": 28955,
+          "wordCount": 28999,
           "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
           "imageUrl": "https://media.wired.com/photos/6b24845fa270127231ddec95/191:100/w_1280,c_limit/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg"
         },
@@ -1015,7 +1035,7 @@
           "description": "Xcimer Energy plans to use lasers and molten salt to generate power. Unusually, it’s releasing peer-reviewed papers detailing the science behind its first proposed power plant.",
           "link": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
           "publishedOn": "2026-12-18T10:00:00.000Z",
-          "wordCount": 25719,
+          "wordCount": 25799,
           "title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
           "imageUrl": "https://media.wired.com/photos/6b2401b9a24b2adfd642360e/191:100/w_1280,c_limit/20260515-xcimer-006-scaled.jpg"
         },
@@ -1025,7 +1045,7 @@
           "description": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
           "link": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
           "publishedOn": "2026-12-17T23:18:08.000Z",
-          "wordCount": 29500,
+          "wordCount": 29515,
           "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
           "imageUrl": "https://media.wired.com/photos/6b24687ca270127231ddec8a/191:100/w_1280,c_limit/The-Gear-That%E2%80%99s-Helping-Me-Become-a-Minimalist-Traveler.jpg"
         },
@@ -1035,7 +1055,7 @@
           "description": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
           "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
           "publishedOn": "2026-12-17T21:19:42.000Z",
-          "wordCount": 43397,
+          "wordCount": 43405,
           "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
           "imageUrl": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/191:100/w_1280,c_limit/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg"
         },
@@ -1045,7 +1065,7 @@
           "description": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
           "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
           "publishedOn": "2026-12-17T20:47:10.000Z",
-          "wordCount": 26392,
+          "wordCount": 26401,
           "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
           "imageUrl": "https://media.wired.com/photos/6b2448a35f734d952d8164fa/191:100/w_1280,c_limit/20261217_133902.jpg"
         },
@@ -1055,7 +1075,7 @@
           "description": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
           "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
           "publishedOn": "2026-12-17T19:36:49.000Z",
-          "wordCount": 26279,
+          "wordCount": 26288,
           "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
           "imageUrl": "https://media.wired.com/photos/6b2419cae90a304bb7ec038a/191:100/w_1280,c_limit/GettyImages-2310361638.jpg"
         },
@@ -1065,7 +1085,7 @@
           "description": "Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.",
           "link": "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/",
           "publishedOn": "2026-12-17T19:02:36.000Z",
-          "wordCount": 25898,
+          "wordCount": 26062,
           "title": "Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years",
           "imageUrl": "https://media.wired.com/photos/6b241f438cfbc2d116caae03/191:100/w_1280,c_limit/GettyImages-2189879262.jpg"
         },
@@ -1075,7 +1095,7 @@
           "description": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
           "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
           "publishedOn": "2026-12-17T18:42:51.000Z",
-          "wordCount": 25525,
+          "wordCount": 25603,
           "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
           "imageUrl": "https://media.wired.com/photos/6b24106faacc37101073759e/191:100/w_1280,c_limit/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg"
         },
@@ -1085,7 +1105,7 @@
           "description": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
           "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
           "publishedOn": "2026-12-17T18:16:09.000Z",
-          "wordCount": 26046,
+          "wordCount": 26068,
           "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
           "imageUrl": "https://media.wired.com/photos/6b2438e3a270127231ddec84/191:100/w_1280,c_limit/Audit-Frontier-Labs-Business.jpg"
         },
@@ -1095,7 +1115,7 @@
           "description": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
           "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
           "publishedOn": "2026-12-17T17:00:00.000Z",
-          "wordCount": 27373,
+          "wordCount": 27382,
           "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
           "imageUrl": "https://media.wired.com/photos/6b232912d60349f58b10bea0/191:100/w_1280,c_limit/science_anthropic_ai_biology.jpg"
         },
@@ -1105,7 +1125,7 @@
           "description": "The European Commission says the platform breached its Digital Services Act by neglecting  to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
           "link": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
           "publishedOn": "2026-12-17T13:10:27.000Z",
-          "wordCount": 25030,
+          "wordCount": 25033,
           "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
           "imageUrl": "https://media.wired.com/photos/6b23d3635b12c21d8290d8e1/191:100/w_1280,c_limit/GettyImages-2301766968.jpg"
         },
@@ -1115,7 +1135,7 @@
           "description": "Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.",
           "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
           "publishedOn": "2026-12-17T12:00:00.000Z",
-          "wordCount": 26775,
+          "wordCount": 26787,
           "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
           "imageUrl": "https://media.wired.com/photos/6b22f484fd22d297b5a17116/191:100/w_1280,c_limit/Security_A%20Malicious%20Friend%20Request%20Could%20Hack%20WeChat%20Accounts%20With%20Zero%20Clicks_v1.jpg"
         },
@@ -1125,7 +1145,7 @@
           "description": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
           "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
           "publishedOn": "2026-12-17T11:45:00.000Z",
-          "wordCount": 29457,
+          "wordCount": 29466,
           "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
           "imageUrl": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/191:100/w_1280,c_limit/culture_fake_celebrity_gossip_ai.jpg"
         },
@@ -1135,7 +1155,7 @@
           "description": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
           "link": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
           "publishedOn": "2026-12-17T11:30:00.000Z",
-          "wordCount": 26541,
+          "wordCount": 26550,
           "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
           "imageUrl": "https://media.wired.com/photos/6b22d8c4f870d67f21e8e3f4/191:100/w_1280,c_limit/Pristine-Galaxy-Science-1962401946.jpg"
         },
@@ -1145,7 +1165,7 @@
           "description": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.",
           "link": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
           "publishedOn": "2026-12-17T11:15:00.000Z",
-          "wordCount": 29827,
+          "wordCount": 29856,
           "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
           "imageUrl": "https://media.wired.com/photos/6b22da2fe1d46fefaa27054a/191:100/w_1280,c_limit/Dell-XPS-13-vs.-MacBook-Air--More-Similar-Than-You-Might-Think.jpg"
         },
@@ -1155,7 +1175,7 @@
           "description": "Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.",
           "link": "https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/",
           "publishedOn": "2026-12-17T11:00:00.000Z",
-          "wordCount": 27691,
+          "wordCount": 27700,
           "title": "‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing",
           "imageUrl": "https://media.wired.com/photos/6b184c57aa20b95254e31068/191:100/w_1280,c_limit/Dune-is-Best-Kind-of-Fan-Fiction-Culture.jpg"
         },
@@ -1165,7 +1185,7 @@
           "description": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
           "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
           "publishedOn": "2026-12-17T10:00:00.000Z",
-          "wordCount": 26997,
+          "wordCount": 27006,
           "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
           "imageUrl": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/191:100/w_1280,c_limit/AI-Therapist-Culture.jpg"
         },
@@ -1175,7 +1195,7 @@
           "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
           "link": "https://www.wired.com/story/home-depot-promo-code/",
           "publishedOn": "2026-12-17T06:00:00.000Z",
-          "wordCount": 32202,
+          "wordCount": 32211,
           "title": "Home Depot Promo Codes: 30% Off in December 2026",
           "imageUrl": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/191:100/w_1280,c_limit/WIRED-Coupons-R2_13.png"
         },
@@ -1185,7 +1205,7 @@
           "description": "Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.",
           "link": "https://www.wired.com/story/pura-promo-code/",
           "publishedOn": "2026-12-17T06:00:00.000Z",
-          "wordCount": 27851,
+          "wordCount": 27872,
           "title": "Pura Promo Codes: $20 Off December 2026",
           "imageUrl": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/191:100/w_1280,c_limit/WIRED-Coupons-11.jpg"
         },
@@ -1195,7 +1215,7 @@
           "description": "Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.",
           "link": "https://www.wired.com/story/dermstore-promo-code/",
           "publishedOn": "2026-12-17T06:00:00.000Z",
-          "wordCount": 28999,
+          "wordCount": 29017,
           "title": "Dermstore Coupons: 25% Off for December 2026",
           "imageUrl": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/191:100/w_1280,c_limit/WIRED-Coupons-R2_6.png"
         },
@@ -1205,7 +1225,7 @@
           "description": "Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.",
           "link": "https://www.wired.com/story/abt-promo-code/",
           "publishedOn": "2026-12-17T06:00:00.000Z",
-          "wordCount": 27000,
+          "wordCount": 27009,
           "title": "ABT Promo Codes & Discounts for December 2026",
           "imageUrl": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/191:100/w_1280,c_limit/WIRED-Coupons-R2_14.png"
         },
@@ -1215,7 +1235,7 @@
           "description": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
           "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
           "publishedOn": "2026-12-16T20:45:00.000Z",
-          "wordCount": 26342,
+          "wordCount": 26351,
           "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
           "imageUrl": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/191:100/w_1280,c_limit/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg"
         },
@@ -1225,7 +1245,7 @@
           "description": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
           "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
           "publishedOn": "2026-12-16T13:57:42.000Z",
-          "wordCount": 33474,
+          "wordCount": 33487,
           "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
           "imageUrl": "https://media.wired.com/photos/6b21b0ba7d30d59ca31ad932/191:100/w_1280,c_limit/Steil-01.jpg"
         },
@@ -1235,7 +1255,7 @@
           "description": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
           "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
           "publishedOn": "2026-12-16T12:00:00.000Z",
-          "wordCount": 27366,
+          "wordCount": 27375,
           "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
           "imageUrl": "https://media.wired.com/photos/6b197002e2b53b487994ffdf/191:100/w_1280,c_limit/120726_Cocaine-to-crack-users%204.jpg"
         },
@@ -1245,7 +1265,7 @@
           "description": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
           "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
           "publishedOn": "2026-12-16T11:45:00.000Z",
-          "wordCount": 28851,
+          "wordCount": 28890,
           "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
           "imageUrl": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/191:100/w_1280,c_limit/GettyImages-2290400797.jpg"
         },
@@ -1255,7 +1275,7 @@
           "description": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
           "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
           "publishedOn": "2026-12-16T11:33:00.000Z",
-          "wordCount": 36858,
+          "wordCount": 36867,
           "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
           "imageUrl": "https://media.wired.com/photos/6af78dee04380d6fbf425df6/191:100/w_1280,c_limit/The-Best-Digital-Notebooks-and-Smart-Pens.jpg"
         },
@@ -1265,7 +1285,7 @@
           "description": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
           "link": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
           "publishedOn": "2026-12-16T11:30:00.000Z",
-          "wordCount": 25579,
+          "wordCount": 25661,
           "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
           "imageUrl": "https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/191:100/w_1280,c_limit/mileipacto.jpg"
         },
@@ -1275,7 +1295,7 @@
           "description": "I’d never ridden an ebike before this one, and now I never want to go back.",
           "link": "https://www.wired.com/review/lectric-xp-lite-3/",
           "publishedOn": "2026-12-16T11:15:00.000Z",
-          "wordCount": 24361,
+          "wordCount": 24370,
           "title": "Lectric XP Lite3 Review: Beginner-First",
           "imageUrl": "https://media.wired.com/photos/6b222c0bb95f6c5e9e037366/191:100/w_1280,c_limit/Review--Lectric-XP-Lite3.jpg"
         },
@@ -1285,7 +1305,7 @@
           "description": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
           "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
           "publishedOn": "2026-12-16T11:00:00.000Z",
-          "wordCount": 31610,
+          "wordCount": 31619,
           "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
           "imageUrl": "https://media.wired.com/photos/6b21d7ad870c429530d98523/191:100/w_1280,c_limit/WATT_MiraMurati_2537.jpg"
         },
@@ -1295,7 +1315,7 @@
           "description": "These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.",
           "link": "https://www.wired.com/story/best-smart-bird-feeders/",
           "publishedOn": "2026-12-16T11:00:00.000Z",
-          "wordCount": 49683,
+          "wordCount": 49721,
           "title": "The Best Smart Bird Feeders for Backyard Birding (2026)",
           "imageUrl": "https://media.wired.com/photos/69ebdf79c2561fc92a314957/191:100/w_1280,c_limit/The-Best-Smart-Bird-Feeders-for-Backyard-Birding.jpg"
         },
@@ -1305,7 +1325,7 @@
           "description": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
           "link": "https://www.wired.com/story/best-laptop-deals-december-2026/",
           "publishedOn": "2026-12-16T10:45:00.000Z",
-          "wordCount": 29269,
+          "wordCount": 29286,
           "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
           "imageUrl": "https://media.wired.com/photos/6b21e263fbfc5301003c99c2/191:100/w_1280,c_limit/The-Best-Laptop-Deals-on-Some-of-My-Favorites-Right-Now.jpg"
         },
@@ -1315,29 +1335,9 @@
           "description": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists’ preferred presidential candidate.",
           "link": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
           "publishedOn": "2026-12-16T10:30:00.000Z",
-          "wordCount": 29693,
+          "wordCount": 29702,
           "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
           "imageUrl": "https://media.wired.com/photos/6b1c4e9c96c09ac72e38f117/191:100/w_1280,c_limit/GettyImages-1230087022.jpg"
-        },
-        {
-          "id": "680699f9c41d1c9625b212cb",
-          "author": "Louryn Strampe",
-          "description": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
-          "link": "https://www.wired.com/story/vimeo-promo-code/",
-          "publishedOn": "2026-12-16T06:00:00.000Z",
-          "wordCount": 27161,
-          "title": "Vimeo Promo Codes: 40% Off This December 2026",
-          "imageUrl": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/191:100/w_1280,c_limit/WIRED-Coupons-R2_14.png"
-        },
-        {
-          "id": "67b4f3536aeb9b93c37c1cbe",
-          "author": "Molly Higgins",
-          "description": "Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.",
-          "link": "https://www.wired.com/story/max-promo-code/",
-          "publishedOn": "2026-12-16T06:00:00.000Z",
-          "wordCount": 28355,
-          "title": "HBO Max Promo Code: 50% Off | December 2026",
-          "imageUrl": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/191:100/w_1280,c_limit/WIRED-Coupons-13.jpg"
         },
         {
           "id": "6abc0b61297b0fd25b3f2cf1",
@@ -1345,7 +1345,7 @@
           "description": "High-performance mountaineering and hiking apparel doesn't have to break the bank.",
           "link": "https://www.wired.com/story/mountain-hardwear-promo-codes/",
           "publishedOn": "2026-12-16T06:00:00.000Z",
-          "wordCount": 26589,
+          "wordCount": 26600,
           "title": "Mountain Hardwear Coupon Code 15% Off December 2026",
           "imageUrl": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/191:100/w_1280,c_limit/WIRED-Coupons-5.jpg"
         },
@@ -1355,39 +1355,19 @@
           "description": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
           "link": "https://www.wired.com/story/nike-promo-code/",
           "publishedOn": "2026-12-16T06:00:00.000Z",
-          "wordCount": 30843,
+          "wordCount": 30854,
           "title": "Nike Promo Codes and Discounts: 30% for December 2026",
           "imageUrl": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/191:100/w_1280,c_limit/WIRED-Coupons-12.jpg"
         },
         {
-          "id": "6761d5ad5b998d54c2f9cdbc",
-          "author": "Molly Higgins",
-          "description": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
-          "link": "https://www.wired.com/story/total-wireless-promo-code/",
+          "id": "680699f9c41d1c9625b212cb",
+          "author": "Louryn Strampe",
+          "description": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
+          "link": "https://www.wired.com/story/vimeo-promo-code/",
           "publishedOn": "2026-12-16T06:00:00.000Z",
-          "wordCount": 28491,
-          "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
-          "imageUrl": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/191:100/w_1280,c_limit/WIRED-Coupons-4.jpg"
-        },
-        {
-          "id": "69c14a90c8c019cf2b9a5309",
-          "author": "Boutayna Chokrane",
-          "description": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
-          "link": "https://www.wired.com/story/ulta-coupon/",
-          "publishedOn": "2026-12-16T06:00:00.000Z",
-          "wordCount": 30712,
-          "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-          "imageUrl": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/191:100/w_1280,c_limit/WIRED-Coupons-R2_3.png"
-        },
-        {
-          "id": "67d879bf81a4d165ab8f1213",
-          "author": "Harry Rabinowitz",
-          "description": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
-          "link": "https://www.wired.com/story/lg-promo-code/",
-          "publishedOn": "2026-12-16T06:00:00.000Z",
-          "wordCount": 30142,
-          "title": "LG Promo Code: 20% Off for December 2026",
-          "imageUrl": "https://media.wired.com/photos/67b63b985a505b018b67ed90/191:100/w_1280,c_limit/WIRED-Coupons-R2_17.png"
+          "wordCount": 27170,
+          "title": "Vimeo Promo Codes: 40% Off This December 2026",
+          "imageUrl": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/191:100/w_1280,c_limit/WIRED-Coupons-R2_14.png"
         },
         {
           "id": "674632f1989e3c09f802f92c",
@@ -1395,9 +1375,29 @@
           "description": "Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.",
           "link": "https://www.wired.com/story/therabody-promo-code/",
           "publishedOn": "2026-12-16T06:00:00.000Z",
-          "wordCount": 31362,
+          "wordCount": 31371,
           "title": "Therabody Promo Codes: 15% Off December 2026",
           "imageUrl": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/191:100/w_1280,c_limit/WIRED-Coupons-15.jpg"
+        },
+        {
+          "id": "6761d5ad5b998d54c2f9cdbc",
+          "author": "Molly Higgins",
+          "description": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
+          "link": "https://www.wired.com/story/total-wireless-promo-code/",
+          "publishedOn": "2026-12-16T06:00:00.000Z",
+          "wordCount": 28500,
+          "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
+          "imageUrl": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/191:100/w_1280,c_limit/WIRED-Coupons-4.jpg"
+        },
+        {
+          "id": "67d879bf81a4d165ab8f1213",
+          "author": "Harry Rabinowitz",
+          "description": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+          "link": "https://www.wired.com/story/lg-promo-code/",
+          "publishedOn": "2026-12-16T06:00:00.000Z",
+          "wordCount": 30151,
+          "title": "LG Promo Code: 20% Off for December 2026",
+          "imageUrl": "https://media.wired.com/photos/67b63b985a505b018b67ed90/191:100/w_1280,c_limit/WIRED-Coupons-R2_17.png"
         }
       ]
     }
