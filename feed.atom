@@ -1,42 +1,715 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-22T05:30:17.616Z</id>
+    <id>urn:2026-12-22T18:43:51.339Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-22T05:30:17.616Z</updated>
+    <updated>2026-12-22T18:43:51.339Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
-        <title type="html"><![CDATA[英国探讨如何对AI征税 担忧机器取代人工冲击税收]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10189803</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10189803"/>
-        <updated>2026-12-22T04:42:20.000Z</updated>
-        <summary type="html"><![CDATA[英国要求对人工智能征税的呼声日益高涨，担心这项技术可能给公共财政造成巨大缺口。
-彭博社报道，经济学家和政界人士警告称，如果人工智能（AI）导致收入从劳动者转向拥有和使用这项技术的企业，经济活动中可能有更大一部分将适用针对企业利润的较低税率。
-智库IPPR星期二（12月22日）说，由于AI技术可能造成大量就业岗位流失，加上相关利润流向在海外纳税的企业，到2036-37财年这项技术可能导致英国公共财政出现高达1100亿英镑（约1827亿新元）的缺口。
-诺贝尔经济学奖得主约翰逊（Simon Johnson）认为，在人工智能推动的经济变革中，各国政府最终需要重新平衡对劳动所得和资本所得的征税方式。约翰逊担任英国新成立的人工智能经济研究所主席，监测AI对经济的影响。
-他说：“我们对劳动征税，却不对算力征税，因此企业在考虑要创造多少就业岗位时会将这一点纳入考量。” 
-英国财政部也意识到这一问题，但迄今很少公开谈及相关计划。针对一项要求披露该领域工作情况的信息自由申请，英国财政部回应称，由于掌握的相关信息过多，无法作出具体答复。英国财政部尚未回复第二项申请，下个月是答复的最后期限。
-英国税收结构凸显了这一挑战。英国税务海关总署（HMRC）在2025-26财年征收约9400亿英镑税款，其中所得税和国民保险缴款占比超过一半，而企业税收仅占11%。
-这一问题并非英国独有。国际货币基金组织的数据显示，发达经济体对劳动所得征收的平均税率约为30%，而对资本征收的税率约为20%。]]></summary>
+        <title type="html"><![CDATA[There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report]]></title>
+        <id>6b256733d011319caec61ee3</id>
+        <link href="https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"/>
+        <updated>2026-12-22T18:00:43.000Z</updated>
+        <summary type="html"><![CDATA[Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.]]></summary>
+        <author>
+            <name>Lily Hay Newman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire]]></title>
+        <id>6b228cdbb05bd914284995e9</id>
+        <link href="https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/"/>
+        <updated>2026-12-22T17:27:10.000Z</updated>
+        <summary type="html"><![CDATA[Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.]]></summary>
+        <author>
+            <name>Lauren Goode</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Uber and WeRide expand self-driving vehicle partnership to London]]></title>
+        <id>https://techcrunch.com/?p=3202563</id>
+        <link href="https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"/>
+        <updated>2026-12-22T17:21:13.000Z</updated>
+        <summary type="html"><![CDATA[WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.]]></summary>
+        <author>
+            <name>Kirsten Korosec</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cognition brings its AI coding agent Devin to iPhone and iPad]]></title>
+        <id>https://techcrunch.com/?p=3202558</id>
+        <link href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"/>
+        <updated>2026-12-22T16:41:50.000Z</updated>
+        <summary type="html"><![CDATA[Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.]]></summary>
+        <author>
+            <name>Sarah Perez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FTC sues Roblox for allegedly deceiving parents about child safety]]></title>
+        <id>https://techcrunch.com/?p=3202553</id>
+        <link href="https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"/>
+        <updated>2026-12-22T16:36:21.000Z</updated>
+        <summary type="html"><![CDATA[The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.]]></summary>
+        <author>
+            <name>Aisha Malik</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[泽连斯基与特朗普通话 称乌克兰将获得新弹药]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261223-10193613</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261223-10193613"/>
+        <updated>2026-12-22T16:05:31.000Z</updated>
+        <summary type="html"><![CDATA[乌克兰总统泽连斯基与美国总统特朗普通话后说，乌克兰预计很快将收到新一批急需的防空弹药。 
+法新社报道，泽连斯基在即时通信平台Telegram发文说：“我对美方在防空问题上作出的决定表示感谢……拦截导弹的供应又有新进展，这批导弹应该很快就会运抵。”
+在谈到即将达成的暂时停火协议时，泽连斯基说：“确保停火非常重要。我感谢美国总统和所有美国人民坚定不移的支持。”
+他还说，乌克兰预计在即将与俄罗斯进行的新一轮战俘交换中，将有700名乌克兰战俘获释。
+在美国推动下，俄乌两国上周完成了战争爆发以来规模最大的一次战俘交换。]]></summary>
         <author>
             <name>联合早报</name>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[斐济明年2月3日举行大选及修宪公投]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10189629</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10189629"/>
-        <updated>2026-12-22T04:15:58.000Z</updated>
-        <summary type="html"><![CDATA[南太平洋岛国斐济宣布，将于明年2月3日举行大选，并在同一天举行全民公投，决定是否以新宪法取代2013年颁布的现行宪法。
-综合路透社和新华社报道，斐济总统拉拉巴拉武星期一（12月21日）宣布，他已根据总理兰布卡的建议，正式颁布大选及公投令。斐济国会已于星期天（20日）正式解散。 
-根据政府声明，登记选民将在公投中决定是否支持旨在取代现行宪法的《2026年宪法修正法案》。 
-斐济政府此前展开宪法审查工作，包括征询公众意见，并针对国家治理框架提出改革建议。国会于本月17日三读通过修宪法案。
-拟议改革涉及国会代表制度、宪法机构，以及文官政府与军方之间的关系。
-拉拉巴拉武呼吁各政党、候选人及选民以和平方式参与竞选活动，并强调选举委员会及选举事务办公室有责任确保选举和公投独立、透明地进行。
-根据2013年宪法，斐济实行议会民主制，国会采取一院制，议员通过全国比例代表制选出，由掌握国会多数议席的政党或政党联盟组建政府。国会任期为四年，从大选后首次召开会议之日起计算。
-斐济曾于1987年、2000年及2006年发生政变，导致议会民主制度中断。斐济在2006年政变后，于2014年9月恢复举行大选，那也是2013年宪法颁布后的首次大选。]]></summary>
+        <title type="html"><![CDATA[Have your Muse talk to my Muse, and we’ll get something on the calendar]]></title>
+        <id>https://techcrunch.com/?p=3202534</id>
+        <link href="https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"/>
+        <updated>2026-12-22T15:45:15.000Z</updated>
+        <summary type="html"><![CDATA[Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.]]></summary>
+        <author>
+            <name>Sarah Perez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Are we in the middle of the next crypto war?]]></title>
+        <id>https://techcrunch.com/?p=3197330</id>
+        <link href="https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"/>
+        <updated>2026-12-22T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.]]></summary>
+        <author>
+            <name>Lucas Ropek</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[西班牙极右翼呼声党支持费霍任首相]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10193314</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10193314"/>
+        <updated>2026-12-22T14:27:58.000Z</updated>
+        <summary type="html"><![CDATA[西班牙极右翼政党呼声党（Vox）星期二（12月22日）证实，将投票支持保守派人民党党魁费霍出任下一任首相，但尚未决定是否加入联合政府。 
+路透社报道，呼声党党魁阿巴斯卡尔在国会众议院告诉记者：“大家都知道，费霍出任首相已成定局。”新一届国会将于星期三（23日）召开首次会议。
+阿巴斯卡尔说，呼声党在新政府中扮演什么角色，取决于最终与人民党达成什么协议。两党可能正式组成联合政府，也可能由呼声党在不入阁的情况下，在信任投票和财政预算案表决中支持人民党政府。
+人民党在上个月的大选中赢得134个议席，成为国会第一大党。呼声党赢得52席，两党在共有350个议席的众议院合计掌握绝对多数席位。
+西班牙国王费利佩六世将在与各政党展开一轮磋商后，提名首相人选。被问及两党能否在磋商前敲定协议时，阿巴斯卡尔不愿作出预测。
+他说：“我们正在努力……我们希望尽快完成谈判，但最重要的是把事情做好，确保达成一份稳固的协议。”
+众议院预计明年1月就首相人选进行信任投票。]]></summary>
         <author>
             <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[泽连斯基：国产FP-7弹道导弹首次击中俄军事目标]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10193244</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10193244"/>
+        <updated>2026-12-22T14:17:04.000Z</updated>
+        <summary type="html"><![CDATA[乌克兰总统泽连斯基说，乌军首次使用国产新型FP-7弹道导弹，成功击中俄罗斯军事目标。 
+路透社报道，泽连斯基星期二（12月22日）在社交媒体X平台发布一段黑白视频，画面显示导弹似乎击中了目标。他没有透露遭打击的具体目标及其所在地点。
+泽连斯基今年10月曾宣布，乌军首次将FP-7投入实战，但当时并未说明袭击地点及行动是否成功。
+FP-7由乌克兰私营企业Fire Point制造。这家公司是乌克兰最大的长程无人机制造商，并已开始生产巡航导弹和弹道导弹。
+Fire Point说，FP-7的射程为250公里，公司目前正在研发体积更大、射程更远的FP-9弹道导弹，届时将具备打击莫斯科的能力。
+不过，乌克兰的弹道导弹作战能力始终无法与俄罗斯匹敌。俄罗斯的弹道导弹能以数倍音速从高空俯冲而下，在几分钟内击中数百公里外的目标。
+今年11月，乌军动用多款无人机和导弹，炸毁了梁克里米亚大桥的一段桥跨。参与袭击的武器大多由乌克兰自行制造。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日本福冈政坛爆公款私用丑闻 知事议会涉虚报]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10193134</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10193134"/>
+        <updated>2026-12-22T14:11:52.000Z</updated>
+        <summary type="html"><![CDATA[日本福冈县政坛近日接连爆出公款私用丑闻。福冈县议会被指在海外出差期间公私不分，将打高尔夫球、按摩等私人娱乐开销悉数报销。与此同时，福冈县知事服部诚太郎也被揭发在四次海外出差中，绕过正规报销程序，要求旅行社将相关费用以“委托费”的名义蒙混报账。 
+近期频频见报的焦点人物，是福冈县议会前议长藏内勇夫。他被曝自2023年上任以来，共组织了23次“豪华海外考察团”，涉嫌挪用公款达2亿6496万日元（约213万新元）。多名曾随团考察的议员接受媒体采访时坦言：“出差期间分文未付。”
+此外，日媒还揭发福冈县知事及副知事等人的多项海外公务活动存在严重的“虚报”问题。例如，2023年10月访问美国波士顿和纽约期间，由于住宿费超出标准，知事方面便以“委托费”名义掩盖了26万日元的超支账目；行程中原本未包含的82万日元午餐会费，也交由旅行社做假账核销。截至目前，查出的违规经费总额已达约409万日元。
+拥有地方政府调查权的“百条委员会”星期一（12月21日）就此问题质询了多位历任福冈县议会秘书长。他们供称，将超支金额以委任业务名目报账是“惯例”，并解释由于下属不敢违抗上级指示，导致他们无法抵制或阻止此类违规行为发生。
+报道也揭露，藏内勇夫在海外出差期间入住的均是“套房”，所有私人餐饮和娱乐开销均由旅行社先行垫付，回国后再统一向议会报销。更令人瞠目的是，2025年5月赴卡塔尔参加“世界乒乓球锦标赛”申办活动时，有县议员因在房间内吸烟被罚款3.2万日元，这笔赔偿金竟也被计入考察经费中。
+一段在日本网络疯传的视频显示，藏内勇夫与多名议员在泰国曼谷公费考察期间，竟在欢送宴的舞台上模仿电影《铁达尼号》的经典桥段嬉闹。此外，考察团在访问韩国期间，也被曝出用公款支付按摩费用，甚至有三名议员涉足赌场。
+在当前物价飞涨之际，县政府挥金如土的行径激怒了当地民众，要求知事等涉事官员辞职的呼声此起彼伏。有人痛批：“上梁不正下梁歪，知事简直就是犯罪集团的老大。”更有人说：“这是把福冈县民当傻子耍吧！”
+据悉，福冈县政坛长期被指是“黑金温床”。自1987年起，当地连续30多年私下向“议员联盟”发放1200万日元津贴。日本舆论不禁感叹，这类根深蒂固的腐败“脓疮”，恐怕很难彻底清除。]]></summary>
+        <author>
+            <name>符祝慧</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed]]></title>
+        <id>https://techcrunch.com/?p=3202466</id>
+        <link href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"/>
+        <updated>2026-12-22T13:33:18.000Z</updated>
+        <summary type="html"><![CDATA[Meta’s Muse faces an antitrust challenge in India just days after its debut.]]></summary>
+        <author>
+            <name>Jagmeet Singh</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今年冬天最出圈的“氛围感的神”，为何是它？]]></title>
+        <id>23fbfa635460006e7bcf7cbba60c073e</id>
+        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E4%BB%8A%E5%B9%B4%E5%86%AC%E5%A4%A9%E6%9C%80%E5%87%BA%E5%9C%88%E7%9A%84%E2%80%9C%E6%B0%9B%E5%9B%B4%E6%84%9F%E7%9A%84%E7%A5%9E%E2%80%9D%EF%BC%8C%E4%B8%BA%E4%BD%95%E6%98%AF%E5%AE%83%EF%BC%9F"/>
+        <updated>2026-12-22T13:00:00.000Z</updated>
+        <author>
+            <name>三联生活周刊</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[无数文青的“电子粮仓”，这次真的要消失了？]]></title>
+        <id>3d4c598884ade6215e697b1496edd1c3</id>
+        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E6%97%A0%E6%95%B0%E6%96%87%E9%9D%92%E7%9A%84%E2%80%9C%E7%94%B5%E5%AD%90%E7%B2%AE%E4%BB%93%E2%80%9D%EF%BC%8C%E8%BF%99%E6%AC%A1%E7%9C%9F%E7%9A%84%E8%A6%81%E6%B6%88%E5%A4%B1%E4%BA%86%EF%BC%9F"/>
+        <updated>2026-12-22T13:00:00.000Z</updated>
+        <author>
+            <name>三联生活周刊</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More]]></title>
+        <id>69f37ec8711827fc8181331b</id>
+        <link href="https://www.wired.com/story/the-best-android-tablets/"/>
+        <updated>2026-12-22T12:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.]]></summary>
+        <author>
+            <name>Simon Hill</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[有记录以来最强厄尔尼诺料明年1月达峰]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10192803</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10192803"/>
+        <updated>2026-12-22T12:19:12.000Z</updated>
+        <summary type="html"><![CDATA[世界气象组织星期二（12月22日）指出，厄尔尼诺现象预计明年1月达到峰值，并警告未来三个月厄尔尼诺现象仍将维持“超强”水平。 
+法新社报道，根据联合国下属的世界气象组织，本轮厄尔尼诺现象是1950年有记录以来最强的一次，预计明年1月前后达到峰值，随后逐渐减弱。
+不过，厄尔尼诺现象何时达到峰值以及届时的具体强度，仍有待进一步观测才能确定。
+世界气象组织在每月发布的季节性气候展望报告中说：“这场异常强烈的厄尔尼诺现象正在改变全球多地的降雨模式，推高气温，并引发极端天气。”
+“即使过了峰值，厄尔尼诺现象预计仍将在很长一段时间内影响全球气候，使已经饱受严重干旱、缺水、高温、强降雨和洪灾困扰的社区持续面临风险。”
+“因此，厄尔尼诺现象对民众生命和生计、公共卫生、粮食和水安全、经济活动及全球供应链的影响很可能延续至2027年，陆地和海洋生态系统面临的压力也将持续。”
+厄尔尼诺现象会导致赤道太平洋中东部海域的海面温度上升，进而改变全球的风向、气压和降雨模式。
+厄尔尼诺现象通常每两年至七年出现一次，持续约九个月至12个月。它会推高全球大部分地区的气温，加剧人为气候变化的影响。
+在上一轮厄尔尼诺现象的推波助澜下，2023年成为有记录以来第二热的年份，2024年则创下有记录以来的最高气温纪录。
+世界气象组织秘书长绍罗说：“2026年将是有记录以来最热的年份之一，预计2027年还会更热。”]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[以媒：美方和以军不支持 内坦亚胡袭伊计划告吹]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10192744</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10192744"/>
+        <updated>2026-12-22T12:10:17.000Z</updated>
+        <summary type="html"><![CDATA[以色列国防军电台星期二（12月22日）报道，前总理内坦亚胡本月下台前试图对伊朗发动袭击，但因未获美国和以色列军方支持而未能成事。 
+路透社报道，内坦亚胡星期一（21日）说，他12月9日指示军方做好在数天内袭击伊朗的准备，但以色列新政府叫停了这项行动。新任总理艾森科特于12月10日就职。
+艾森科特和国防部长利伯曼均否认内坦亚胡的说法，指他意在阻挠新政府施政，而非应对任何迫在眉睫的威胁。 
+三名安全官员告诉路透社，内坦亚胡也受到国防部门官员的批评。官员向他的办公室指出，他的言论可能加剧以色列与伊朗的冲突。内坦亚胡回应说，他事先已就讲话内容与国防部门协调。
+以色列国防军电台引述多名官员报道，内坦亚胡明知自己很可能在数天内下台，仍指示军方在这段时间内做好发动袭击的准备。
+不过，报道说，袭击计划未获美国支持，以军总参谋长扎米尔也不赞成以色列单独采取军事行动，况且当时的天气条件也不允许发动袭击，因此最终并未下达攻击命令。
+艾森科特星期一指责内坦亚胡散布谎言，为谋取个人政治利益而牺牲以色列的安全利益。他告诉记者，12月11日与内坦亚胡会面办理交接时，对方并未告知他曾下达任何新的攻击命令。
+利伯曼发声明说，有关当局将调查此事，“内坦亚胡必须对此作出交代”。
+他说：“内坦亚胡为保住自己的权位，阻止新政府成立，不顾以色列国防军的反对，下达一道明显违法的命令。一旦执行，将导致数以千计的平民和以军士兵丧命。”
+内坦亚胡星期一说，如果当时发动袭击，“将进一步削弱伊朗，重创其大规模杀伤性武器制造计划，并加速伊朗政权垮台”。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Don’t Have to Touch My Toilet, and Neither Should You]]></title>
+        <id>6b0095a57019831f314b2475</id>
+        <link href="https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/"/>
+        <updated>2026-12-22T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.]]></summary>
+        <author>
+            <name>Julian Chokkattu</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[默茨拒绝设工作组研究取缔德国选择党]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10192627</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10192627"/>
+        <updated>2026-12-22T11:59:30.000Z</updated>
+        <summary type="html"><![CDATA[德国总理默茨星期二（12月22日）拒绝成立工作小组研究是否应取缔极右翼政党德国选择党的提议，坚称应通过选举击败这个政党。 
+法新社报道，德国选择党成员齐格蒙德当选萨克森—安哈尔特州州长，成为德国自1945年以来首名执掌州政府的极右翼政治人物。数天后，德国联邦参议院于上周提出上述倡议。
+这项获得德国16个州中12个支持的倡议，呼吁默茨政府参与研究通过哪些途径取缔反移民、反回教且亲俄的德国选择党。
+不过，默茨接受播客节目《Machtwechsel》访问时明确说：“各州和联邦政府不会联合成立这样的工作小组。”
+他指出，联邦参议院已有权直接向联邦宪法法院提出取缔德国选择党的动议，目前掌握的有关该党的资料也足以支持这么做。
+他说：“我们并不缺乏相关证据。”他举例说，德国选择党计划通过大规模驱逐移民实施“种族清洗”。
+不过，默茨重申一贯立场，认为应通过政治途径而非司法手段击败德国选择党。
+“我们不能通过取缔持有这些立场的政党……来终结一场充满争议的政治辩论。”
+目前在全国民调中领先的德国选择党，去年被德国国内情报机构联邦宪法保卫局认定为“右翼极端主义”组织。不过，由于该党就此提起诉讼，这项认定已暂停生效，等候法院裁决。
+根据德国战后制定的宪法，取缔政党的法律门槛极高。德国至今仅取缔过两个政党，分别是极右翼的社会主义帝国党和德国共产党，两者均在上世纪50年代遭取缔。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[塞尔维亚炸药厂爆炸已致20死 俄罗斯否认涉案]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10192704</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10192704"/>
+        <updated>2026-12-22T11:56:04.000Z</updated>
+        <summary type="html"><![CDATA[塞尔维亚代内政部长达契奇星期二（12月22日）说，本月发生的炸药厂连环爆炸事件的死亡人数已增至20人。俄罗斯否认是这起事件的幕后黑手。 
+路透社报道，塞尔维亚公共广播电视台引述达契奇的话说，一名伤者在医院不治，法医研究所也确认另外三人为爆炸事件的遇难者。
+塞尔维亚官方上星期五（18日）公布的死亡人数为16人。
+塞尔维亚国营的“第一火花”（Prva Iskra）炸药厂12月12日发生连环爆炸，波及首都贝尔格莱德郊区的一个住宅区，导致数百栋房屋受损，数千人被迫疏散。
+塞尔维亚当局正在欧盟检察官的协助下调查爆炸原因。
+《纽约时报》星期六（19日）报道，美国情报界评估认为，俄罗斯总参谋部情报总局是这起爆炸事件的幕后黑手。
+克里姆林宫发言人佩斯科夫星期二否认俄罗斯与此事有关。他说：“这些指控完全没有根据，与事实毫无关系。我们对此坚决予以否认。”
+俄罗斯经济发展部长列舍特尼科夫星期一访问塞尔维亚时说，一些西方媒体企图破坏俄塞关系。
+他说，塞尔维亚方面已多次向俄方保证，没有直接或间接向乌克兰出口弹药，因此俄罗斯没有动机炸毁这家炸药厂。
+他也表明，俄方愿意协助调查这起事件。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[两卡车逾2亿新元晶片遭劫 美AI设备失窃案激增34%]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10191504</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10191504"/>
+        <updated>2026-12-22T11:53:44.000Z</updated>
+        <summary type="html"><![CDATA[（洛杉矶讯）美国人工智能产业蓬勃发展，价值不菲的先进晶片和数据中心设备随之成为有组织犯罪集团的盗窃目标。大批失窃晶片和设备流向海外黑市，不仅暴露人工智能供应链的安全漏洞，也凸显美国对先进技术出口执行管制的难度。 
+美联社报道，美国南加利福尼亚州本月发生一起特大晶片盗窃案，两名印度公民涉嫌盗走两卡车总值2亿美元（约2亿6000万新元）的英伟达超级晶片，是迄今涉案金额最高的同类案件之一。 
+供应链风险管理公司Overhaul今年10月报告，自2024年以来，美国数据中心设备货物盗窃案激增34%。犯罪集团的锁定目标包括服务器、先进晶片和铜线等高价值设备，往往在这些货物还没运到数据中心，便从仓库或运输车辆劫走。
+美国西南运输安全委员会主席考夫林说：“这不是随机的盗窃，而是针对特定货物的预谋作案。” 
+Overhaul情报与应对部门主管拉蒙指出，越来越多涉及案件的是有充足资源、众多人手，且与全球黑市网络挂钩的有组织犯罪集团。 
+Overhaul估计，美国人工智能（AI）供应链约六至七成的失窃货物最终运往海外。制造商通过追踪服务器和晶片首次启用的地点，发现部分失窃设备流入了中国等地。美国目前禁止向中国直接出口某些先进晶片。
+拉蒙指出，美国的出口限制无意间推高了黑市需求，这类晶片在非法市场的售价估计可达合法市场价格的两三倍。
+
+加州成晶片盗窃重灾区
+
+加州有美国最繁忙的港口与密集的仓储物流设施，全美约37%的货物盗窃案发生在这个州属。
+今年8月，一批价值1140万美元的英伟达电脑硬件从北加州运出后失踪；圣何塞附近一座仓库也有价值700万美元的英伟达晶片失窃。
+犯罪集团甚至动用AI技术策划盗窃行动，包括伪造可以假乱真的货运文件，令物流企业更难核实运输人员身份和货物交接手续。
+为遏制高端货物被窃，美国联邦调查局正在建立实时信息共享网络，促进私营安保企业与各州地方执法机构的合作。
+美国货物防盗与追踪网络CargoNet运营副总裁刘易斯认为，随着大量资金涌入AI基建，美国除了加强对晶片的销售监管，也须加大对供应链基本安保的投入。 
+“我们不能只盯着那些光鲜亮丽的技术，而应着重保障供应链安全。”]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[日本拟明年2月发射首颗太空监视卫星]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10192660</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10192660"/>
+        <updated>2026-12-22T11:49:25.000Z</updated>
+        <summary type="html"><![CDATA[日本防卫省星期二（12月22日）宣布，计划明年2月27日在种子岛宇宙中心使用主力运载火箭H3，发射首颗太空领域感知（SDA）卫星，以加强太空监视能力。 
+《读卖新闻》报道，这颗卫星将用于监视其他国家的卫星。
+中国和俄罗斯据称正在研发能够在太空中攻击其他卫星的“杀手卫星”。日本此举旨在防范中俄威胁，建立卫星防御体系。
+首颗SDA卫星将利用光学传感器拍摄外国卫星，分析其位置、外形和性能。若顺利进入轨道，这将是首颗由日本防卫省和自卫队独立运作的卫星。
+日本防卫省计划最快明年3月将航空自卫队改组为航空宇宙自卫队。防卫省也将组建一支专门负责太空作战的自卫队部队，负责操作SDA卫星。
+日本内阁12月18日通过的《防卫力量整备计划》也纳入了研发第二颗SDA卫星的方针。这颗卫星预计能够根据在太空中收集的无线电波数据，确定其他国家卫星的位置及获取其他相关信息。
+第二颗SDA卫星计划于2032财政年度或之后发射，届时将与首颗光学SDA卫星协同运作，进一步提升太空监视能力。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[富士山非登山季遇险 直升机救援每五分钟83新元]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10192605</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10192605"/>
+        <updated>2026-12-22T11:45:41.000Z</updated>
+        <summary type="html"><![CDATA[日本山梨县政府星期二（12月22日）宣布，在非登山季攀登富士山遇险、须出动直升机救援的登山客，将按直升机飞行时间，每五分钟缴付1万零300日元（约83新元）的救援费。 
+法新社报道，山梨县政府希望借此遏制贸然攀登富士山的行为。富士山是日本最高峰，也是一座活火山，一年中大部分时间都被积雪覆盖。
+富士山的登山步道每年7月初至9月初开放，期间大批登山客为观赏日出，连夜沿着陡峭崎岖的山坡登顶。然而，夏季以外的登山环境可能在短时间内变得极为险恶，当局向来劝阻民众在非登山季登山。
+山梨县知事长崎幸太郎星期二告诉记者：“我们已决定，凡在非登山季攀登富士山，最终须由直升机救离的登山客，都得缴付费用。”
+据当地媒体报道，直升机救援行动一般耗时约一小时。
+长崎幸太郎说，收费旨在“更合理地分担救援费用，并保障登山客的安全”。
+他说，若在非登山季登山前按规定向当局报备，并采取充分安全措施的登山客，可获减收救援费。
+据警方和媒体当时报道，去年4月，一名中国大学生在富士山遇险，由直升机救下山。数天后，他为寻找遗失的手机再次登山，结果又受困，须再度接受救援。
+富士山横跨山梨县和静冈县。静冈县政府近日也宣布，将向在非登山季贸然登山的民众征收类似的直升机救援费，每五分钟收费1万1800日元。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[澳洲政府：近期网络攻击黑手为犯罪集团 非国家行为体]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10192475</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10192475"/>
+        <updated>2026-12-22T11:34:24.000Z</updated>
+        <summary type="html"><![CDATA[（悉尼／法兰克福综合电）澳大利亚政府表明，近期针对当地企业和政府机构的一系列网络攻击，是资源雄厚的海外犯罪集团干下的，并非国家行为体所为；总理阿尔巴尼斯承诺尽力保护消费者和企业，并确保供应链在年底佳节期间持续运转。 
+阿尔巴尼斯星期二（12月22日）召开线上会议，与联邦及各州政府官员讨论近期波及多家企业的网络攻击。他警告，由于人工智能（AI）飞速发展，黑客攻击的”速度越来越快，手段越来越复杂，持续时间也越来越久”。 
+澳洲行业数据显示，单单12月份就有90多家机构遭网络攻击，连内政部也遭殃。当中，最大连锁超市伍尔沃斯（Woolworths）的黑客攻击最为严重，导致自动批发系统中断，不但波及农民与供应商，一些门店在圣诞节临近时也面临断货，网上销售更已中断两周，且预计今年内不会恢复。 
+不过，澳洲信号局局长布莱德肖（Abigail Bradshaw）在会上说，相对于欧洲地区超市近期遭袭击的幕后黑手指向国家行为体，澳洲近期的攻击事件增加并非蓄意针对澳洲的策略，而是“海外多地拥有资源与能力的网络犯罪分子”所为。 
+她指这些犯罪分子都是“伺机而动”，有证据显示他们的动机是“获取可用于榨取财务收益的敏感信息”。 
+因此，阿尔巴尼斯星期二再次提醒澳洲民众预防黑客利用被窃取的信息发动新一波诈骗潮。他也敦促民众勿因一些超市缺货而恐慌抢购，政府正竭尽所能维持供应量在年关逼近期间稳定运作。 
+
+欧洲央行官员促民众保留现金应急
+
+随着针对欧洲金融机构的网络袭击事件在今年翻涨一倍，达到90宗，欧洲央行敦促民众保留一些现金，以备不时之需。 
+欧洲央行监管委员会成员托米宁（Anneli Tuominen）星期一接受德国《商报》访问时警告，黑客正在利用强有力的AI工具发动袭击，因此民众必须做好准备面对更快速频繁的网络攻击。  
+托米宁指出，欧洲的网络安全责任目前由欧洲金融监管当局、各国网安机构甚至军方分散承担，她呼吁欧盟成立一个机构，专门应对网络威胁。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[暴风雪来袭 西雅图陷入瘫痪]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10192470</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10192470"/>
+        <updated>2026-12-22T11:30:58.000Z</updated>
+        <summary type="html"><![CDATA[美国华盛顿州最大城市西雅图星期天（12月20日）遭受突如其来的冬季风暴侵袭，导致交通陷入瘫痪，数百趟航班被迫取消。在圣诞节出游高峰期间，美国其他地区也可能出现类似情况。 
+气象预测专家原本预计，西雅图大部分地区的降雨可能会转为降雪，但不会形成积雪。然而，星期天西雅图实际降雪量却达到约13厘米，逼近通常为约15厘米的全年降雪量。
+受积雪和结冰影响，西雅图-塔科马国际机场的三条跑道星期天一度全部关闭，截至星期一（21日）仍有不少旅客滞留机场。因风雪而倒下的树木也破坏了供电设施，到星期一下午仍有超过35万户家庭和企业无电可用。
+根据气象预报，星期三（23日）在美国东南部地区可能出现更多风暴并引发洪水。（法新社）]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers]]></title>
+        <id>6b2178cfaa43f6a82a57ab29</id>
+        <link href="https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/"/>
+        <updated>2026-12-22T11:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.]]></summary>
+        <author>
+            <name>Aarian Marshall</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[分析：美中俄南极之争 引发地缘政治担忧]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10191419</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10191419"/>
+        <updated>2026-12-22T11:26:33.000Z</updated>
+        <summary type="html"><![CDATA[（华盛顿综合电）美国与中国和俄罗斯在南极洲的竞争日益升温，将带来地缘政治风险。这或将改变几十年来，南极洲一直被视为宁静的科学研究净土，且长期由美国主导的局面。 
+《华尔街日报》报道，过去20年中国在南极洲兴建的科考站数量已超过其他国家，预计将在2028年启用第六座科研站。到时，这座科研站将是中方在南极洲偏远地区、没有任何国家驻站的首个站点。中国目前有三个全年有人值守的科考站。
+报道指出，俄罗斯在南极洲和北极地区与中国的合作日益密切，如今也在升级部分老旧设施。美国国家地理空间情报局下属网站发布的分析指出，俄国在南极有五座科考站全年运行，三座仅在特定季节有人驻守，另外三座已经停止运作。 
+美国南极计划（U.S. Antarctic Program）的数据显示，美国在南极洲有三个全年运行科考站和12个半永久性营地。这些站点的数量会根据研究计划而有所更动。比如由各国南极项目管理机构组成的国际组织“国家南极项目管理委员会”在2024年的统计报告中，就列出七处美国设施。 
+报道指出，美国在南极洲的设施和补给线都急须全面整修，破冰船和飞机也须更新。
+南极洲受到1959年一项国际条约管制，规定南极洲仅能用于和平目的，禁止设军事基地和进行军事演习，并且不允许领土主权要求。此外，条约缔约国可以在南极洲建科学考察站，但这些考察站必须随时接受外部检查。
+分析认为，美国的对手在南极不断扩大存在，将带来地缘政治风险，因为一些科研设备也可用于军事目的。
+美国前外交官蒙蒂安说：“南极洲过去70年来一直和平宁静，我们不能想当然地认为，未来也一定如此。这些，是没有任何保障的”。蒙蒂安曾在2018年至2023年担任美国国务院南极事务高级顾问。 
+美国国务院说，美国驻南极洲的人员比其他国家多，每年向南极洲派出约3000人。国务院发言人回答媒体询问说，当局密切关注中国不断扩大的存在，并会尽力维护美国的利益。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The USAID Files Are Turning Into a Debacle for the Trump Administration]]></title>
+        <id>6b19a5f074a9db6aa8d45f46</id>
+        <link href="https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/"/>
+        <updated>2026-12-22T11:15:00.000Z</updated>
+        <summary type="html"><![CDATA[A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.]]></summary>
+        <author>
+            <name>Molly Knight Raskin</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MAGA Is Dead. The Battle for ‘America First’ Has Begun]]></title>
+        <id>6b1b1c5bd4b51d57239a2d92</id>
+        <link href="https://www.wired.com/story/expired-tired-wired-far-right-2027/"/>
+        <updated>2026-12-22T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.]]></summary>
+        <author>
+            <name>David Gilbert</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Audiences Don’t Want AI. Hollywood Should Listen to Them]]></title>
+        <id>6b1af789c334233a99274305</id>
+        <link href="https://www.wired.com/story/expired-tired-wired-hollywood-ai/"/>
+        <updated>2026-12-22T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.]]></summary>
+        <author>
+            <name>Angela Watercutter</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn]]></title>
+        <id>6b1c3a5b40c48cf81b013faf</id>
+        <link href="https://www.wired.com/review/amflow-tl-carbon/"/>
+        <updated>2026-12-22T10:45:00.000Z</updated>
+        <summary type="html"><![CDATA[The Avinox motor delivers incredibly natural power, and the bike is stocked with a shocking number of premium and customizable components, given its price.]]></summary>
+        <author>
+            <name>Stephanie Pearson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame]]></title>
+        <id>6a7dfe796f28ee23f8974609</id>
+        <link href="https://www.wired.com/story/best-multi-use-air-purifier/"/>
+        <updated>2026-12-22T10:35:00.000Z</updated>
+        <summary type="html"><![CDATA[These WIRED-tested dual-purpose air purifiers also function as heaters, fans, art pieces, and more, offering the best of both worlds.]]></summary>
+        <author>
+            <name>Molly Higgins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[国会大厦酷似白宫 帕劳“幽灵首都”走红]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10191927</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10191927"/>
+        <updated>2026-12-22T10:14:18.000Z</updated>
+        <summary type="html"><![CDATA[外观酷似美国白宫的宏伟建筑矗立在热带丛林环绕的偏僻山丘上，强烈的视觉反差使太平洋岛国帕劳首都恩吉鲁穆德（Ngerulmud）在社交媒体上走红，吸引外国游客前来打卡拍照。
+根据健力士世界纪录，恩吉鲁穆德是世界上最小的首都。这里除了由四栋总面积约1万2227平方米、希腊罗马风格大楼组成的国会大厦建筑群外，几乎别无他物，大多数工作人员也都住在邻近的科罗尔岛（Koror）。
+帕劳首都原本位于人口集中的科罗尔岛，后于2006年迁至恩吉鲁穆德。游客镜头中的恩吉鲁穆德虽看似一座荒废的“幽灵首都”，但当地公务员说，他们平时都在建筑群内办公，而每逢国会开会，这里就更显热闹。
+帕劳与美国有着悠久的伙伴关系。二战后，联合国在1947年将帕劳交由美国托管，直到1994年10月1日帕劳正式独立为止。（法新社）]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[为什么你每次找AI评理，它都觉得你有道理？| 经济学人圣诞特刊]]></title>
+        <id>38edbd00bb797ddf82664359a752ee30</id>
+        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BD%A0%E6%AF%8F%E6%AC%A1%E6%89%BEAI%E8%AF%84%E7%90%86%EF%BC%8C%E5%AE%83%E9%83%BD%E8%A7%89%E5%BE%97%E4%BD%A0%E6%9C%89%E9%81%93%E7%90%86%EF%BC%9F%7C%20%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%E5%9C%A3%E8%AF%9E%E7%89%B9%E5%88%8A"/>
+        <updated>2026-12-22T10:06:00.000Z</updated>
+        <author>
+            <name>一天一篇经济学人(双语)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pebble Time 2 Review: Long Battery Life and Open-Source Fun]]></title>
+        <id>6abfbad4a6df1c55c8588005</id>
+        <link href="https://www.wired.com/review/pebble-time-2/"/>
+        <updated>2026-12-22T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Gadgety and tactile, the calculator watch of the smartwatch world returns with weeks of battery life and endless open-source tinkering.]]></summary>
+        <author>
+            <name>Julian Chokkattu</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[伊朗誓言就近期暗杀事件实施报复]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10191771</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10191771"/>
+        <updated>2026-12-22T09:45:14.000Z</updated>
+        <summary type="html"><![CDATA[伊朗最高国家安全委员会秘书雷扎伊12月22日（星期二）表态，誓言对近期多起“暗杀”事件展开报复。此前，伊拉克境内发生一起被美媒指为美方所为的袭击，伊朗首都德黑兰附近也发生汽车爆炸事件。 
+法新社报道，雷扎伊在社媒X平台发文说：“伊朗伟大民族的敌人在战场上遭遇惨败，又对经济封锁伊朗人民能否奏效感到绝望，于是仓促采取暗杀手段。等待他们的将是惨痛的报复。”
+伊拉克星期一（21日）发生一起袭击事件，造成三名伊朗人和当地亲伊朗武装组织“真主党旅”一名指挥官死亡。
+伊朗当地媒体报道，伊朗星期二在西南部一个边境口岸接收遇难公民的遗体。
+德黑兰附近一个城镇星期天（20日）发生汽车爆炸事件，造成两人死亡。当地行政长官塔加维称，这是一起“涉及安全的事件”。
+伊朗当局尚未公布这起爆炸事件死者的身份。美国新闻网站Axios引述消息人士报道，其中一人是负责领导伊朗化学武器研发计划的科学家。
+近几个月来，美国和以色列指责伊朗正在研发所谓的“脏弹”，即通过常规爆炸扩散化学或放射性物质的武器。伊朗对上述指控予以否认。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[英国第三季经济增幅下修至0.6%]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10191703</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10191703"/>
+        <updated>2026-12-22T09:37:36.000Z</updated>
+        <summary type="html"><![CDATA[英国最新官方数据显示，今年第三季经济增幅略低于初步估值，但增长势头仍比第二季度强劲。 
+法新社报道，英国国家统计局星期二（12月22日）发声明说，今年7月至9月，英国国内生产总值（GDP）环比增长0.6%，低于此前公布的0.7%。
+国家统计局经济统计主管麦基翁说：“最新数据显示，广告业和租赁业对经济增长的贡献低于此前估计。”
+不过，她指出，整体经济形势并未发生太大变化，服务业仍是推动经济增长的主要动力。
+麦基翁说，电脑编程和咨询服务业仍是对经济增长贡献最大的行业，有迹象显示，从事人工智能（AI）或云计算业务的企业带动了这个行业的增长。
+最新数据也显示，尽管工业产出增加提振了经济，但建筑业第三季度出现萎缩。
+英国第二季经济增长0.5%，与此前公布的数据一致。
+进入第四季，英国经济增长势头有所减弱。国家统计局本月早些时候公布的数据显示，随着英国经济应对能源和借贷成本上升的韧性逐渐减弱，10月份经济陷入零增长。
+英国能源价格上限即将大幅调高，明年初的经济形势可能更加严峻。
+投资管理公司Quilter的投资策略师里斯星期二指出：“明年1月家庭能源开支将大幅增加，英国央行也可能在明年初加息以遏制通货膨胀，英国经济将面临严峻考验。”
+她补充说：“此外，人工智能领域的支出仍在很大程度上支撑经济增长，而全球对这一行业可能面临更严格监管的忧虑加剧，英国经济明年可能面临更多风险。”]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美国制裁效果大减 反促对手抱团应对]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10191471</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10191471"/>
+        <updated>2026-12-22T09:29:25.000Z</updated>
+        <summary type="html"><![CDATA[（华盛顿讯）美国过去20年出台大量制裁措施，向对手发动规模空前的经济战，但如今美国制裁效力已大不如前。与此同时，华盛顿的围堵反而促使中国、俄罗斯、朝鲜和伊朗深化合作，并催生了一个遍布全球的庞大地下经济体系。 
+《华尔街日报》报道，自2005年通过制裁澳门汇业银行切断朝鲜与国际金融体系的联系以来，美国已对全球各地的企业、个人、船只和飞机祭出超过两万项制裁，以迫使伊朗、朝鲜和俄罗斯等对手改变行为，并阻止中国获得美国技术。
+但如今，这一招已不再灵验。朝鲜的核武库正不断扩大，伊朗仍在推进核能力，俄罗斯对乌克兰的战争还在继续，中国也得到了美国尖端晶片。同样受制裁的缅甸军政府，以及古巴政权也仍然稳固。 
+报道指出，美国制裁虽削弱了目标国家，但也使中国、俄罗斯、朝鲜和伊朗形成共同利益，而它们正加强合作，以动摇美国权威。
+这些国家经常就如何应对美国施加的经济压力交换信息，并采取行动阻挠联合国对违反制裁行为的监督工作。它们还利用彼此的金融体系进行商品贸易，从而降低对美元以及由美国控制的金融基础设施的依赖。
+美国官员和知情人士说，美国制裁也助长了庞大的全球地下经济，每年有总额达数百亿美元的交易游离于华盛顿的掌控之外。
+但美国官员认为，规避制裁网络扩大，并不意味着华盛顿已丧失经济影响力。一名美国官员说，俄罗斯和伊朗最想磋商的问题就是针对它们的制裁，这些制裁也曾促使一些国家坐到谈判桌前；与此同时，美国财政部也意识到，美国的对手会不断调整策略，寻找规避制裁的方式。
+另一名美国财政部官员指出，规避制裁的网络起初可能难以追踪，但一旦被发现就会变得极其脆弱。这名官员说，美国制裁对伊朗的冲击尤其大，伊朗如今无法维持电力供应和石油生产，就连学校都无法正常开放。 
+尽管如此，仍有许多美国前官员和外交政策专家质疑，美国的制裁是否正在削弱它自身的力量，而这种力量正是制裁奏效的关键。他们也担心，相较于制裁针对的国家领导人，普通民众受到的伤害可能更大。
+加密货币兴起也影响了美国制裁效果。区块链分析平台Chainalysis的数据显示，2025年全球有超过1000亿美元（约1300亿新元）的资金流向受制裁实体的加密货币地址，较2024年激增近八倍。
+2022年，伊朗首次允许在对外贸易中使用数码货币进行结算。俄罗斯也在两年后效仿伊朗设立一个名为A7的支付网络，通过使用自己的数码货币来绕过西方银行体系。美国调查人员发现，伊朗也曾借助A7网络出售石油和购买武器。
+由于认为应更慎重地使用经济武器，特朗普在第二个任期内出台的制裁措施较少，对伊朗的制裁力度却不断加强。不过，由于担心引发北京反制，特朗普政府虽指中国向伊朗提供武器零部件和材料，但对于向中方施压有所顾忌。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阿斯麦：美国出口管制新法恐加剧全球晶片短缺]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10191561</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10191561"/>
+        <updated>2026-12-22T09:14:23.000Z</updated>
+        <summary type="html"><![CDATA[荷兰半导体设备巨头阿斯麦星期二（12月22日）警告，美国收紧人工智能（AI）关键晶片出口管制的法案，可能加剧全球半导体短缺问题。 
+法新社报道，美国国会星期一（21日）通过一项重大法案，议员认为，这对美国保持科技竞争的领先地位至关重要。不过，有关措施引起美国盟友的忧虑，法案也仍可能遭美国总统特朗普否决。 
+阿斯麦（ASML）是欧洲联盟市值最高的企业，在全球晶片生产中发挥关键作用。荷兰一直反对美国《匹配法案》（MATCH Act）。
+这项法案旨在向美国盟友，尤其是欧洲国家施压，要求它们收紧半导体制造设备的出口管制，否则将面临美国的限制措施。
+阿斯麦星期二发声明说，公司正在审视法案，并评估它可能对客户造成的影响。
+阿斯麦说：“我们担心这项法案可能进一步扰乱全球半导体供应链，加剧现有的供应短缺问题，并影响美国、欧洲及其他经济体的企业和产业。”
+声明指出，法案的落实过程涉及多个复杂层面，包括政府间的谈判。
+阿斯麦强调，美国国会通过法案，不会立即改变公司的业务运作，公司仍计划在明年扩大产能。
+中国星期二指责美国此举破坏国际规则，并表明将采取反制措施。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据]]></title>
+        <id>https://sspai.com/post/121233</id>
+        <link href="https://sspai.com/post/121233"/>
+        <updated>2026-12-22T09:03:00.000Z</updated>
+        <summary type="html"><![CDATA[除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文]]></summary>
+        <author>
+            <name>Matrix机器人</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[从让人失望到销量暴涨，这个“水果界的赌石”经历了什么？]]></title>
+        <id>b300baeebdca08815047d5d2f71518a9</id>
+        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E4%BB%8E%E8%AE%A9%E4%BA%BA%E5%A4%B1%E6%9C%9B%E5%88%B0%E9%94%80%E9%87%8F%E6%9A%B4%E6%B6%A8%EF%BC%8C%E8%BF%99%E4%B8%AA%E2%80%9C%E6%B0%B4%E6%9E%9C%E7%95%8C%E7%9A%84%E8%B5%8C%E7%9F%B3%E2%80%9D%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F"/>
+        <updated>2026-12-22T09:00:00.000Z</updated>
+        <author>
+            <name>三联生活周刊</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[这件对孩子“前额叶友好”的事，你每天都在做吗？]]></title>
+        <id>c786d08381aa78812dd7a83be8b32b2c</id>
+        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E8%BF%99%E4%BB%B6%E5%AF%B9%E5%AD%A9%E5%AD%90%E2%80%9C%E5%89%8D%E9%A2%9D%E5%8F%B6%E5%8F%8B%E5%A5%BD%E2%80%9D%E7%9A%84%E4%BA%8B%EF%BC%8C%E4%BD%A0%E6%AF%8F%E5%A4%A9%E9%83%BD%E5%9C%A8%E5%81%9A%E5%90%97%EF%BC%9F"/>
+        <updated>2026-12-22T09:00:00.000Z</updated>
+        <author>
+            <name>三联生活周刊</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[第四期经济学人精读]]></title>
+        <id>aad30a5702649702d2ed102e70faf002</id>
+        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E7%AC%AC%E5%9B%9B%E6%9C%9F%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%E7%B2%BE%E8%AF%BB"/>
+        <updated>2026-12-22T07:29:00.000Z</updated>
+        <author>
+            <name>一天一篇经济学人(双语)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[有些词，背过了也未必读得懂]]></title>
+        <id>d72d5859059865217f12ec2e5f28026b</id>
+        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E6%9C%89%E4%BA%9B%E8%AF%8D%EF%BC%8C%E8%83%8C%E8%BF%87%E4%BA%86%E4%B9%9F%E6%9C%AA%E5%BF%85%E8%AF%BB%E5%BE%97%E6%87%82"/>
+        <updated>2026-12-22T07:29:00.000Z</updated>
+        <author>
+            <name>一天一篇经济学人(双语)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[新西兰地方议员倡大规模扑杀天鹅惹争议]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10190672</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10190672"/>
+        <updated>2026-12-22T07:20:43.000Z</updated>
+        <summary type="html"><![CDATA[新西兰最大城市奥克兰的天鹅数量不断增加，当地民选代表提议大规模扑杀天鹅，引发争议。
+法新社报道，根据新西兰法律，天鹅属于受保护动物，须获得自然保护部批准方可捕杀。
+不过，资讯自由法公开的电邮显示，奥克兰奥拉凯（Orakei）地方委员会一些成员主张大规模扑杀天鹅。其中，民选代表丘顿（Troy Churton）要求以专业方式组织一场“大规模天鹅灭绝行动”，在两年内彻底清除当地的天鹅。 
+另一名官员则表明，不支持小规模销毁天鹅蛋或循序渐进地控制天鹅数量。
+这些言论引起新西兰小党动物正义党的强烈反弹。该党要求地方政府部长调查此事。 
+动物正义党联合党魁韦雷塔（Danette Wereta）说：“我们看到的情况，远不只是对海滩上鸟粪问题的意见分歧。民选代表公然讨论如何影响舆论、选择性地呈现科学证据，以及在专家提出反对意见的情况下，争取公众支持捕杀野生动物。” 
+丘顿星期二（12月22日）接受新西兰国家广播电台采访时，并未否认电邮中的言论，但强调自己并非一贯敌视天鹅。
+他说：“天鹅有适合它们栖息的地方，但现在不是塔马基路（Tamaki Drive），那里也从来不是。” 
+丘顿也批评动物权益人士的“觉醒主义”，并指出当地沿岸地带有过多的天鹅粪便。 
+韦雷塔说，他们已向地方政府部长及新西兰监察专员提出投诉。她强调：“这些天鹅都是有感知能力的生命个体，有自己的生活、家庭和社会联系。”]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[联合国安理会推荐波拉德任临时秘书长]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10190689</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10190689"/>
+        <updated>2026-12-22T07:18:11.000Z</updated>
+        <summary type="html"><![CDATA[在多次遴选新任秘书长未果后，联合国安全理事会推荐圭亚那外交官波拉德出任联合国临时秘书长，任期两个月。 
+彭博社报道，利比里亚常驻联合国代表布朗（Lewis Garseedah Brown）告诉记者，安理会星期一（12月21日）通过决议，正式推荐波拉德（Catherine Pollard）出任这一职务。这项任命仍须联合国大会批准。
+布朗说，波拉德将从明年1月1日至2月28日代行秘书长职务，但不能成为下任正式秘书长的人选。 
+现任联合国秘书长古特雷斯的任期将于12月31日届满，联合国此前多次尝试选出他的接班人，均未能成功。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美国批准向加拿大出售16架黑鹰直升机]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10190290</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10190290"/>
+        <updated>2026-12-22T06:36:30.000Z</updated>
+        <summary type="html"><![CDATA[美国国务院批准一项总值13亿美元（约16.9亿新元）的军售计划，拟向加拿大出售16架“黑鹰”直升机，供加拿大特种部队替换老旧机型。
+路透社报道，美国国务院星期一（12月21日）说，除了洛克希德马丁旗下西科斯基公司生产的直升机，这项军售计划还包括引擎、机枪、导弹和雷达预警系统、红外线对抗装置，以及保密通信设备等。
+加拿大国防投资局发表声明说，加拿大政府去年12月已向美方提交采购申请函，预计明年初收到美国的正式报价和交付时间表。
+当局强调，无论是采购申请函，还是美方于12月15日向国会发出的军售通知，都不意味着加拿大已承诺采购。最终决定将取决于直升机的性能、供应情况、价格，以及这笔交易能为加拿大国防工业带来的效益。
+加拿大总理卡尼在增加国防开支以达到北约目标的同时，一直寻求减少加拿大对美国军工产业的依赖。
+不过，加拿大国防投资局说，黑鹰是唯一能满足加拿大特种作战部队司令部（CANSOFCOM）各项要求和交付时限的直升机。
+当局说：“这项针对性采购将确保加拿大武装部队在未来的作战环境中，仍能适应作战需求、灵活应变，并与盟军协同作战。” 
+如果加拿大决定采购，根据加拿大《工业和技术效益政策》，洛克希德马丁和生产直升机引擎的通用电气航空航天公司（GE Aerospace）须在加拿大开展总值相当于合同金额100%的商业活动。
+UH-60黑鹰是一款双引擎单旋翼直升机，可用于运送部队、输送物资、疏散伤兵和执行特种任务，可搭载12名全副武装的士兵，最大载货量为9000磅（约4082公斤）。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[韩国最高法院院长遭弹劾 多所高校学生会发起抗议]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10190352</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10190352"/>
+        <updated>2026-12-22T06:33:49.000Z</updated>
+        <summary type="html"><![CDATA[韩国国会通过最高法院院长曹喜大弹劾案引发的争议持续发酵，多所高校学生会相继通过决议谴责国会，并计划举行大规模联合抗议集会。韩国执政党共同民主党表明愿意与大学生展开对话。
+韩联社报道，韩国多所高校学生会定于星期三（12月23日）举行旨在维护民主宪政秩序的联合集会，抗议国会弹劾曹喜大并导致他停职。
+韩国执政党共同民主党党首金民锡星期二（22日）在国会说，民主党希望随时随地与大学生沟通，并已向集会主办方传达这一立场。
+金民锡强调，民主党经过长期忍耐和审慎考虑，最终决定弹劾曹喜大，但也会虚心接受外界有关加强与民众沟通、争取更广泛共识的批评。他承诺，民主党将不设限地与大学生讨论各种议题，认真倾听学生的声音。
+继高丽大学之后，韩国总统李在明的母校中央大学，以及延世大学和釜山大学的学生大会也连夜通过决议，谴责国会弹劾曹喜大。三所大学参与投票的学生中，分别有89.9%、97.6%及98.8%支持有关决议。
+首尔大学、西江大学及梨花女子大学等多所高校也陆续安排召开学生大会，讨论弹劾案。
+韩国国会本月10日在共同民主党及四个进步派政党的主导下，通过曹喜大弹劾案。
+弹劾案列举六项理由，包括曹喜大在“12·3”紧急戒严事件中未履行捍卫司法权的职责、审理涉及在野党主要总统候选人违反《公职选举法》的案件时未遵循常规审判程序，以及内乱案庭审程序存在瑕疵等。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔]]></title>
+        <id>https://sspai.com/post/120416</id>
+        <link href="https://sspai.com/post/120416"/>
+        <updated>2026-12-22T06:31:23.000Z</updated>
+        <summary type="html"><![CDATA[在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。查看全文]]></summary>
+        <author>
+            <name>Ventuss</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[美国收紧晶片出口管制 中国人工智能产业面临哪些冲击？]]></title>
+        <id>https://www.zaobao.com.sg/news/world/story20261222-10189930</id>
+        <link href="https://www.zaobao.com.sg/news/world/story20261222-10189930"/>
+        <updated>2026-12-22T05:53:15.000Z</updated>
+        <summary type="html"><![CDATA[美国国会通过一项新法案，旨在进一步限制阿里巴巴、腾讯及字节跳动等中国科技巨头获取美国先进人工智能（AI）晶片，包括通过海外业务获取相关晶片的渠道。 
+美国自2022年以来限制部分人工智能晶片出口至中国。新法案将把部分现行管制措施纳入法律，并进一步收紧中国企业在海外获取算力的限制。法案仍须由美国总统特朗普签署才能生效。
+根据路透社报道，以下是新法案可能对中国人工智能产业造成的影响。
+
+哪些芯片将被禁止出口，涉及哪些公司？
+
+根据法案，若人工智能领域性能最强的晶片拟出售给在中国开展业务的企业，美国政府必须拒绝发放出口许可证。
+法案并未列明具体晶片型号，但所设定的技术门槛将涵盖英伟达最先进的B200及B300处理器，以及超微半导体（AMD）性能相当的晶片。
+法案实际上也将禁止这类晶片出口至被美国国防部列为涉嫌与中国军方有关联的企业的海外子公司。这些企业包括阿里巴巴、腾讯、百度及华为。
+至于其他中国企业的海外业务单位，美国政府原则上也将拒绝发放相关出口许可证，但仍可逐案批准销售。这一原则也将适用于范围更广、性能相对较低的先进晶片。
+
+中国企业还能购买英伟达H200晶片吗？
+
+根据美国政府今年1月出台的规定，英伟达获准向经审批的中国客户出售H200晶片。这是目前美国允许中国购买的最先进晶片。
+美国政府对H200及其他一些先进晶片的销售征收25%的关税。
+根据新法案，H200晶片经美国政府批准后仍可出售给中国企业，但输华数量将受到限制，相关销售也须事先通报美国国会。
+不过，英伟达今年11月透露，公司已停止向中国供应H200晶片，北京方面也不鼓励企业购买这款晶片。
+
+中国企业还有哪些晶片可用？
+
+新法案可能加深中国企业对国产晶片的依赖，但国产晶片在生产及性能方面仍面临挑战。
+中国企业或仍可获取性能较低的美国晶片。不过，消息人士透露，英伟达已暂停向中国供应多款根据美国现行规定获准出口的产品，包括L20、RTX Pro 5000及RTX Pro 6000D晶片。英伟达也取消了原定的RTX Pro 5500晶片试运计划。
+目前尚不清楚英伟达暂停供货的原因。新法案并不会自动禁止所有这类产品出口至中国。
+路透社今年10月报道，阿里巴巴、字节跳动及腾讯已订购超过300万张RTX Pro 5500显卡，按标价计算，总值超过350亿美元（约455亿新元）。 
+
+中国企业还能在海外使用英伟达晶片吗？
+
+近年来，越来越多中国科技企业转向海外数据中心，以获取英伟达高性能晶片提供的算力，无须直接进口这些晶片。
+美国上月出台的新规要求，向为中国企业提供大量算力的海外数据中心供应特定晶片，须获得美国政府批准。
+新法案将进一步加强对中国企业远程使用先进晶片的监管，包括通过云服务获取算力，甚至可能波及由美国境内提供的算力服务。新增限制措施的具体范围，将取决于美国商务部设定的门槛。
+此外，法案也寻求进一步收紧美国盟友供应先进晶片制造设备的限制，可能影响中芯国际（SMIC）、长鑫存储（CXMT）及长江存储（YMTC）等中国半导体制造商。]]></summary>
+        <author>
+            <name>联合早报</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[直播预告｜冬至，好事正酿，所遇皆喜]]></title>
+        <id>dc4c2eeacc0b299547ba9d177f9f9a91</id>
+        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E7%9B%B4%E6%92%AD%E9%A2%84%E5%91%8A%EF%BD%9C%E5%86%AC%E8%87%B3%EF%BC%8C%E5%A5%BD%E4%BA%8B%E6%AD%A3%E9%85%BF%EF%BC%8C%E6%89%80%E9%81%87%E7%9A%86%E5%96%9C"/>
+        <updated>2026-12-22T04:02:00.000Z</updated>
+        <author>
+            <name>三联生活周刊</name>
         </author>
     </entry>
     <entry>
@@ -70,63 +743,6 @@ Kenny Holston/The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[金正恩称已采取进一步措施强化朝鲜核武力量]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10189364</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10189364"/>
-        <updated>2026-12-22T03:22:52.000Z</updated>
-        <summary type="html"><![CDATA[朝鲜领导人金正恩说，朝鲜已采取进一步措施强化核武力量，并重申朝鲜的核地位不可逆转。
-朝中社星期二（12月22日）报道，朝鲜劳动党第九届中央委员会第三次扩大全体会议星期一在平壤闭幕。为期四天的会议是朝鲜每年年底确定国家政策方向的重要会议。
-金正恩在会上说，朝鲜党和政府将坚持并彻底贯彻无条件发展和加强核武力量的路线。
-他说：“我们绝不会容忍敌对势力单方面企图改变朝鲜的宪法和战略地位，并将坚决遏制这些企图。” 
-金正恩透露，朝鲜已采取进一步的果断措施强化国家核武态势，但未说明具体内容。
-韩国庆南大学远东问题研究所教授林乙出告诉法新社，金正恩提及宪法和战略地位，意味着拥有和发展核武力量对朝鲜而言，已不再仅仅是一项政策选择或谈判筹码，而是国家身份认同不可分割的一部分。
-他说：“这意味着平壤不仅会拒绝外界提出的无核化要求，也会拒绝冻结核武计划。” 
-韩国统一研究院高级研究员洪珉则认为，朝鲜采取的新措施可能涉及军事力量结构、打击目标、任务、指挥安排及制度框架的调整，包括增加在韩国和日本的打击目标。
-金正恩也对朝鲜核威慑力量的运作及核反应态势表示满意，并称朝鲜武装力量的编成已有所改变，军方已做好准备，利用新型武器系统应对最新威胁。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美国起诉Roblox 指误导家长及违儿童隐私法]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10189154</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10189154"/>
-        <updated>2026-12-22T03:10:03.000Z</updated>
-        <summary type="html"><![CDATA[美国联邦贸易委员会起诉网络游戏公司Roblox及其首席执行长，指他们在游戏平台的安全方面误导家长，公司也涉嫌违反儿童隐私保护法。
-综合路透社和彭博社报道，美国联邦贸易委员会（FTC）与犹他州和宾夕法尼亚州总检察长星期一（12月21日）在犹他州联邦法院入禀起诉Roblox及公司联合创办人兼首席执行长巴祖基（David Baszucki）。
-委员会在长达122页的起诉书中说：“Roblox邀请数百万名儿童和青少年在平台上设计和玩游戏，并宣称设有层层防护措施。这些都是空头承诺。” 
-委员会指巴祖基明知有关安全保障的承诺不实，却仍作出这些承诺。
-委员会也指出，尽管Roblox声称会过滤所有文字聊天内容，阻止用户分享个人资料，但儿童仍可通过语音聊天等功能，在未经家长同意的情况下分享个人资料。
-委员会说，Roblox的儿童和青少年用户遭受种种骇人伤害，包括性邀约、性剥削、勒索、诱骗、绑架和强奸。 
-委员会和两州政府依据《儿童网络隐私保护法》和州消费者保护法索赔，并要求审计Roblox从虚拟货币赚取的利润，以及向消费者作出赔偿。
-Roblox发言人说：“我们不同意这些有失偏颇的指控。” 
-发言人说，公司仍持有联邦贸易委员会儿童隐私保护计划的认证，也是业内最早要求用户在聊天前核实年龄的公司之一，今后将继续加强对年幼用户的保护。
-Roblox此前说，美国用户须完成年龄验证才能与其他玩家聊天，未成年人也只能与年龄相近的用户聊天。公司今年较早时还为年幼用户推出按年龄划分的账户，并限制他们可玩的游戏。
-Roblox是全球最大的游戏平台之一，允许用户自行设计游戏和与其他用户一起玩游戏。自发生成年性侵犯者通过平台接触儿童的事件后，Roblox在全球各地受到严格审视。
-Roblox在美国面对超过200起诉讼，指公司设计的儿童游戏平台让成年性侵犯者有机会锁定和接触儿童。美国近12个州也分别提起诉讼，Roblox今年4月支付3600万美元（约4683万新元），与其中三个州达成和解。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[特朗普图书馆基金会拟低价购入红十字会总部]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10189169</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10189169"/>
-        <updated>2026-12-22T03:06:48.000Z</updated>
-        <summary type="html"><![CDATA[美国媒体报道，特朗普政府已同意以2500万美元（约3252万新元）的价格，将美国红十字会总部所在的建筑群出售给特朗普的图书馆基金会，售价不到房地产估值的四分之一。
-《华盛顿邮报》星期一（12月21日）援引美国总务管理局的消息报道，这笔涉及三座建筑的交易预计将在90天内完成。 
-美国红十字会对此表示震惊，并质疑交易的合法性。美国国会早在1913年就授予红十字会永久使用这处房地产的权利。
-美国红十字会总裁兼首席执行官霍尔茨发表声明说：“如果总务管理局已达成协议出售美国红十字会总部的报道属实，那将令人极为失望，因为迄今我们甚至未能与总务管理局或白宫的任何人就此事进行沟通。” 
-他说，红十字会认为总务管理局出售上述大楼“没有任何法律依据”，仍希望总务管理局或推动这项交易的人士愿意听取红十字会的意见。 
-白宫及总务管理局均未立即回应媒体的置评请求。
-民主党籍众议员卡斯特罗星期一晚发表声明，批评这项交易公然违法。 
-他说：“国会通过的法律规定，这座建筑必须作为美国红十字会总部。特朗普政府无权将它出售给特朗普图书馆基金会。这实际上是窃取联邦政府财产。” 
-特朗普开启第二个总统任期以来，积极重塑美国首都的面貌，以及多个地标、文化和历史机构，试图留下鲜明的个人印记。这些大刀阔斧的单方面改革措施，被批评者及反对者指为扩张权力的行为，部分措施也面临法律挑战。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[回顾 2026 这一年，我的远程工作、开源与商业化]]></title>
         <id>https://sspai.com/post/121051</id>
         <link href="https://sspai.com/post/121051"/>
@@ -150,63 +766,6 @@ Prelinger Archives, via Getty Images]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[美国批准对沙特120亿美元军售计划]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10189001</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10189001"/>
-        <updated>2026-12-22T02:24:25.000Z</updated>
-        <summary type="html"><![CDATA[在沙特阿拉伯与也门胡塞武装战事加剧之际，美国国务院批准一项总值120亿美元的对沙特军售计划，拟向沙特出售弹道导弹预警和卫星通信系统及相关设备。 
-路透社报道，美国国务院星期一（12月21日）发表声明说，沙特已要求购买弹道导弹预警卫星、卫星地面控制站，以及其他通信安全装置和通信设备。
-国务院说，已于12月18日向国会提交必要的证明文件，通报这项军售计划。美国政府将通过竞争性招标选定主要承包商。
-沙特是美国的重要盟友，也是全球最大的原油出口国。伊朗支持的胡塞武装不断出动无人机和发射导弹，袭击沙特能源基础设施和商业场所，沙特也加大对胡塞武装在也门据点的空袭力度。
-胡塞武装控制的也门萨巴通讯社本月较早时报道，沙特空袭也门一处拘留设施，造成数十人死亡。沙特国际传播中心当时说，正在处理路透社的置评请求。
-胡塞武装今年9月攻占也门红海沿岸的战略要地，并向曼德海峡推进后，双方战事加剧。曼德海峡是波斯湾产油国通往全球市场的重要航道。
-美国和以色列今年2月底对伊朗发动袭击，引发的冲突蔓延至区内其他地区，沙特与胡塞武装的战事已成为美以伊战争的另一条战线。
-战事升级也导致联合国2022年斡旋达成的停火协议瓦解。这项协议一度使沙特领导的联军与胡塞武装之间的战斗基本停止。沙特领导的联军支持国际承认的也门政府，胡塞武装则控制也门人口最密集的地区。
-多年来，沙特的人权记录使美国与沙特的军事关系备受审视。人权倡导者指沙特限制少数族群、记者、异议人士、性少数群体和劳工的权利，也有侵犯这些群体权益的报道。沙特否认支持或参与国内侵犯人权的行为。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美国圣诞出行高峰遇冬季风暴 西雅图数百航班延误取消]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188912</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188912"/>
-        <updated>2026-12-22T02:13:32.000Z</updated>
-        <summary type="html"><![CDATA[美国即将迎来圣诞假期出行高峰，一股强烈冬季风暴预计从星期二起席卷美国中部及东部地区，可能在假日季最繁忙的几天里扰乱出行。
-综合法新社和美联社报道，西北部的西雅图已遭暴雪侵袭，数百趟航班取消，华盛顿州超过35万户家庭和商家断电。
-美国天气预报中心预测，这股风暴将于星期二（12月22日）起给中西部部分地区带来超过30厘米的降雪。风暴正从墨西哥湾及大西洋吸纳大量水汽，大气水汽含量接近同期历史纪录，符合厄尔尼诺现象的天气模式。
-首都华盛顿及费城预计从星期三（23日）下午开始出现豪雨，随后波及纽约及波士顿。截至圣诞节当天早上，纽约和波士顿的降雨量预计达三英寸（约76毫米），部分地区阵风时速超过80公里。能见度低、道路积水及强风将影响航空及陆路交通。
-美国汽车协会估计，今年12月23日至明年1月3日期间，将有1亿2150万美国人出行至少80公里，人数略低于去年的历史纪录。
-美国西北部的交通已受到恶劣天气冲击。西雅图星期天突降暴雪，积雪厚达13厘米，导致道路湿滑，西雅图-塔科马国际机场三条跑道一度因积雪和结冰全部关闭。
-航班追踪网站FlightAware的数据显示，该机场星期一（21日）和星期天共有数百趟航班取消或延误，大批旅客滞留机场。
-阿拉斯加航空也为一趟航班的乘客受困停机坪数小时致歉。西雅图港务局说，这场风暴的猛烈程度及持续时间前所未见，机场必须持续进行除雪及除冰作业，以确保安全运作。
-截至星期一，华盛顿州仍有超过35万户家庭和商家断电，电力公司尚无法确定何时能恢复供电。
-气象专家预计，美国东海岸的天气状况将在圣诞节当天显著改善，但新英格兰部分地区仍可能持续降雨及出现小雪。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI向部分伙伴开放更先进AI模型]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188769</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188769"/>
-        <updated>2026-12-22T01:46:12.000Z</updated>
-        <summary type="html"><![CDATA[美国人工智能（AI）公司OpenAI推出一项名为Voyager的新计划，让部分合作伙伴使用比目前向公众开放的AI模型更先进的模型。
-法新社报道，OpenAI星期一（12月21日）在博客文章中说，除了让合作伙伴提前使用现有模型，公司也可能为不同的合作伙伴开发专属模型。
-OpenAI告诉法新社，公司希望严格筛选参与这项计划的机构和企业，以确保能为它们提供足够的支援和算力。
-目前参与这项计划的企业包括晶片设计公司超微半导体（AMD）、电子商务平台Shopify和电子游戏发行商Epic Games。
-根据OpenAI的博客文章，这些企业可使用一款名为GPT-Ada的模型。这款模型尚未在市场上推出，OpenAI仍在探索它的能力。
-在超微半导体的应用中，Ada展现出设计新晶片方面的进步。
-Epic Games首席运营官福格尔（Daniel Vogel）在声明中说：“游戏开发将从此改观。”
-OpenAI告诉法新社，参与Voyager计划的客户按使用量付费，或与公司另行签订定制协议。美国新闻网站Axios报道，部分协议的价值可能各达数亿美元。
-这项策略标志着OpenAI商业模式的转变。此前，OpenAI主要向所有用户开放一系列模型，唯一显著的例外是部分模型基于网络安全考量而限制使用，与商业策略无关。
-同样地，OpenAI的竞争对手Anthropic也仅向少数通过审核的企业和机构开放旗下最先进的Mythos模型，让它们修补安全漏洞。
-OpenAI计划利用这些早期试验的成果改进模型的后续版本，最终向更多用户开放。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[美国众议院全票通过法案，收紧芯片出口管制]]></title>
         <id>https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/</id>
         <link href="https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/?utm_source=RSS"/>
@@ -222,117 +781,6 @@ Eric Lee for The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[美国指九名拉美及加勒比地区人士为中共效力 撤销签证]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188700</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188700"/>
-        <updated>2026-12-22T01:31:54.000Z</updated>
-        <summary type="html"><![CDATA[美国宣布对加勒比海及拉丁美洲地区九名人士实施签证限制，指控他们替中国共产党行事。
-法新社报道，美国国务卿鲁比奥星期一（12月21日）发表声明说：“我们针对伯利兹、牙买加、巴拿马以及特立尼达和多巴哥（Trinidad and Tobago）这些美国坚定伙伴的公民采取行动，再次表明我们反对北京方面胁迫和收买我们区域伙伴的行径。” 
-被撤销美国签证的九人包括多名政商界人士，其中有巴拿马前能源秘书乌里奥拉，以及特立尼达和多巴哥前国家安全部长欣兹。 
-欣兹星期一召开记者会，驳斥美方指控是诽谤，并要求美方出示证据。
-他说：“在我的整个政治生涯中，我从未收受任何贿赂。”他也要求鲁比奥及其他美国官员公开说明他涉嫌哪些不当行为。 
-其他被撤销签证的人士包括巴拿马海事管理局前负责人，以及三名被美方指控协助扩大中共在巴拿马影响力的人士。
-伯利兹的一名政治人物、前律师史密斯（Godfrey Philip Smith）被美方指控是协助传播中国宣传信息的中共关键代理人；牙买加房地产企业高管陈子平（音译，Chen Ziping）也面对类似指控。
-鲁比奥警告，特朗普政府将动用一切可用手段，维护西半球的稳定。
-特朗普开启第二个总统任期以来，美国日益加强对加勒比海及拉丁美洲事务的干预。
-今年1月，美军进入委内瑞拉抓捕时任总统马杜罗，华盛顿随后支持时任副总统罗德里格斯接任总统，并控制委内瑞拉的石油出口。特朗普政府也加强对古巴的封锁，导致古巴燃料严重短缺。
-此外，特朗普多次扬言要夺回巴拿马运河的控制权，美军也持续在区域内打击涉嫌贩毒的船只。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[澳洲警告第二波网络攻击或将来袭]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188626</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188626"/>
-        <updated>2026-12-22T01:12:54.000Z</updated>
-        <summary type="html"><![CDATA[澳大利亚内政部长伯克警告，犯罪团伙可能利用近期网络攻击中窃取的资料发动第二波攻击，并借助人工智能（AI）骗取民众信任，呼吁民众提高警惕。 
-法新社报道，伯克星期二（12月22日）接受澳大利亚广播公司（ABC）访问时说：“目前这波网络攻击为下一波攻击创造了条件。” 
-他说，过去由人执行的诈骗手段，如今可借助非常逼真的AI合成语音实施。犯罪团伙可能在夏季期间冒充技术支援人员，在几周内多次致电受害者，逐步建立信任，再发送一些资料，让受害者以为必须立即上传。
-他说：“最严重的资料外泄就发生在这一刻。” 
-他警告，澳洲民众接到电话时，与他们交谈的可能是犯罪团伙用来发动新一轮网络攻击的AI机器人。
-澳洲总理阿尔巴尼斯星期二告诉记者，网络攻击的速度越来越快，手法越来越复杂，持续性也越来越强。 
-他说：“澳大利亚和世界其他地方一样，正面对前所未有的一波网络安全事件。” 
-阿尔巴尼斯定于当天主持紧急会议，与各州和领地领导人商讨如何应对接连发生的网络犯罪事件。
-根据澳洲网络安全公司IronSights汇整的名单，澳洲12月已有超过90家机构遭遇网络安全事件，包括澳洲国民银行、生育诊所Monash IVF和五金连锁店Bunnings。
-澳洲最大连锁超市伍尔沃斯（Woolworths）的网上服务因黑客攻击中断，估计损失超过1亿美元，网上购物服务要到明年才能恢复。
-
-法国最大电子产品零售商遭网袭
-
-另据法新社报道，法国最大消费电子产品零售商Fnac Darty星期一（21日）说，集团遭网络攻击，顾客个人资料可能外泄。
-集团在发给顾客的电邮中说，黑客利用一个应用程序的漏洞，从数据库窃取部分资料，可能外泄的资料包括顾客姓名、电邮地址和邮寄地址。
-集团告诉法新社，顾客的银行资料、订单记录和密码均未受影响，但没有透露可能受影响的人数。
-
-西班牙交通部门遭网袭 服务或受阻数天
-
-路透社报道，正值民众准备在圣诞节期间出行之际，西班牙交通与道路安全部门星期一说，部分服务因网络攻击受阻，影响可能持续数天。
-当局没有说明哪些服务受到影响，仅表示服务将逐步恢复。
-西班牙数据保护机构说，今年已接获超过8853起个人资料外泄通报，去年为2735起。单是11月，通报数量就激增至1767起。
-这个机构在声明中说，网络威胁日益复杂，部分原因是有人恶意使用AI。
-近几个月来，欧洲企业和公共服务机构接连遭遇借助AI发动的网络攻击，导致业务运作受阻，敏感资料外泄，波及医疗、交通和能源等领域。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[特朗普宣布对进口无烟煤征收100%关税]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188611</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188611"/>
-        <updated>2026-12-22T01:03:12.000Z</updated>
-        <summary type="html"><![CDATA[美国总统特朗普以国家安全为由，宣布对进口无烟煤征收100%关税，但与美国达成贸易协议的部分发达经济体可享有较低税率。
-综合法新社和新华社报道，特朗普星期一（12月21日）签署总统公告，指美国进口无烟煤（Anthracite coal）的数量及相关情况已威胁美国国家安全。
-公告指出：“美国拥有丰富的优质无烟煤资源，但以不公平低价进口的外国无烟煤，过去几年显著增加，并持续侵占美国市场。” 
-新关税将于明年1月11日生效。英国的关税税率上限为10%，欧盟成员国、日本、韩国、台湾、瑞士及列支敦士登的税率上限则为15%。
-美国本身也是无烟煤出口国。美国商务部今年6月依据1962年《贸易扩展法》第232条启动国家安全调查，认定进口无烟煤威胁美国关键产业所需的国内生产能力，尤其是钢铁制造业。
-商务部也指控向美国出口无烟煤的国家存在不公平的贸易和劳工行为。
-美国商务部援引的贸易数据显示，秘鲁去年占美国无烟煤进口量超过62%。世界银行数据显示，美国去年进口价值约4260万美元（约5541万新元）的无烟煤，主要来自秘鲁，其他来源包括英国、中国及加拿大。
-白宫说，新关税措施有助于确保美国无烟煤生产具备商业可行性，这对于满足美国经济及国家安全需求至关重要。
-特朗普已指示美国商务部长及贸易代表与外国贸易伙伴展开或继续谈判，以解决进口量问题，并可能根据谈判结果调整关税。
-无烟煤又称硬煤，碳含量高，能量密度居各类煤炭之首，也是钢铁制造业的重要原料。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic推出Claude 5.6 加强安全防护]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188509</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188509"/>
-        <updated>2026-12-22T00:24:58.000Z</updated>
-        <summary type="html"><![CDATA[美国人工智能（AI）巨头Anthropic推出两款Claude 5.6模型，在加强安全防护的同时，提升编程和处理专业工作的能力，收费维持不变。
-路透社报道，Anthropic星期一（12月21日）推出的两款新模型分别是Claude Opus 5.6和Claude Sonnet 5.6。
-随着AI安全问题日益受到关注，AI开发商正竞相向企业推销功能强大的工具。Anthropic在升级模型的同时，也收紧安全防护措施。
-Anthropic说，新的防护措施旨在防止模型在密码分析等领域遭到滥用。针对Opus 5.6的防护措施也涵盖先进AI技术的研发。 
-公司说，一些无害的请求在初期也可能遭到拦截，但公司计划逐步放宽限制。
-Anthropic说，Opus 5.6在商业工作流程测试中的得分是上一代模型的两倍多，在编程、法律和医疗保健领域的评测中也名列榜首。
-Sonnet 5.6每个词元（token）的收费仅为Opus 5.6的一半，编程能力则超越竞争对手OpenAI的GPT-6.3 Astra。Sonnet 5.6也成为Claude免费版的默认模型。
-Opus 5.6每输入100万个词元收费4美元，每输出100万个词元收费20美元。Sonnet 5.6的收费则分别为2美元和10美元。
-Anthropic也推出Claude 3D Builds功能，可根据用户的描述生成三维模型，并将模型传送至3D打印机打印。
-Anthropic星期一较早时也修订了《Claude宪章》，以防范自主性日益增强的AI代理（agent）遭到滥用。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[以色列新总理将首晤特朗普 伊朗问题成首要议题]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188520</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188520"/>
-        <updated>2026-12-22T00:21:03.000Z</updated>
-        <summary type="html"><![CDATA[以色列新任总理艾森科特星期二将首次与美国总统特朗普举行会谈，伊朗问题将是首要议题。艾森科特希望借此行展现与前任总理内坦亚胡不同的执政风格，表明自己是美国值得信赖且愿意合作的盟友。 
-综合法新社和彭博社报道，艾森科特星期二（12月22日）将闪电访问美国，在佛罗里达州海湖庄园与特朗普会晤。
-一名白宫官员星期一告诉法新社，特朗普期待听取艾森科特亲自阐述如何加强以色列安全、促进区域稳定，以及进一步巩固美以两国的伙伴关系。
-这名官员透露，两国领导人预计将讨论如何阻止伊朗取得核武器、推进特朗普提出的加沙20点和平计划、维护约旦河西岸稳定，以及拓展以色列与周边国家实现和平的机会。
-美国也希望推动以军从黎巴嫩南部重新部署。目前，黎巴嫩军方在接管真主党控制地区方面取得进展。
-曾任以军总参谋长的艾森科特本月10日取代内坦亚胡出任总理，承诺结束前任政府造成的政治分裂。尽管特朗普与内坦亚胡关系密切，但他对艾森科特上台表示欢迎，并相信艾森科特将是美国应对伊朗问题的可靠伙伴。
-美以约10个月前对伊朗发动战争。艾森科特与内坦亚胡对于如何处理伊朗战事，包括是否恢复军事打击，存在分歧。
-面对内坦亚胡的抨击，艾森科特已明确表明，将继续在加沙展开军事行动，直至瓦解哈马斯，但同时也会推进特朗普去年10月提出的加沙和平计划。
-艾森科特星期一与特朗普主导成立的和平委员会举行会谈。委员会随后发表声明说，哈马斯拥有一个真正但有时限的机会放下武器。
-艾森科特警告，若哈马斯拒绝解除武装，以色列将动用武力来实现这一目标。
-尽管内坦亚胡政府去年10月接受加沙停火协议，促成剩余人质获释，但以军仍持续在加沙展开军事行动。加沙当局称，以军星期一的袭击造成八名巴勒斯坦人死亡。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等]]></title>
         <id>https://sspai.com/post/121210</id>
         <link href="https://sspai.com/post/121210"/>
@@ -340,27 +788,6 @@ Anthropic星期一较早时也修订了《Claude宪章》，以防范自主性�
         <summary type="html"><![CDATA[少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...查看全文]]></summary>
         <author>
             <name>少数派编辑部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[白宫助阿联酋企业争金矿 鲁比奥喊停]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188415</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188415"/>
-        <updated>2026-12-21T23:58:27.000Z</updated>
-        <summary type="html"><![CDATA[白宫曾出面协助一家与美国总统特朗普家族有商业联系的阿联酋企业，争取委内瑞拉一个大型金矿项目的多数股权。美国国务卿鲁比奥担心此举引发利益冲突的质疑，要求政府停止介入，交易随后陷入停顿。
-路透社星期一（12月21日）独家引述六名知情人士报道，白宫今年夏天要求时任白宫幕僚长怀尔斯的办公室出面，推动总部设在美国的金矿公司Gold Reserve接受一项协议，让阿联酋国际资源控股公司（IRH）取得Siembra Minera金矿项目的多数股权。
-这是委内瑞拉规模最大的未开发采矿项目之一。
-两名知情人士说，负责美国对委内瑞拉政策的鲁比奥9月17日在白宫一场闭门会议上指出，政府应停止干预这个项目，因为此举可能让人觉得政府有意让一家与特朗普家族有联系的企业获益。
-Gold Reserve本月在美国得克萨斯州一家法院起诉IRH等公司，指IRH非法取得金矿项目权益，白宫也不当介入，为IRH提供协助。Gold Reserve要求赔偿至少12亿美元（约15.6亿新元）。
-Gold Reserve也指IRH要求它支付12亿美元，换取项目20%的股权。
-IRH否认诉讼中的指控，并在给路透社的声明中说，公司已就金矿项目达成协议，正等待美国财政部发放许可证，但没有说明与哪一方达成协议。
-知情人士说，若没有鲁比奥首肯，美国财政部外国资产控制办公室不太可能发放许可证。 
-鲁比奥关注的另一个问题是，Gold Reserve曾寻求特朗普的女婿布洛斯（Michael Boulos）协助，游说美国政府帮助公司取回2022年被委内瑞拉前总统马杜罗撤销的45%项目股权。
-IRH母公司国际控股公司（IHC）主席塔赫农也是阿联酋国家安全顾问。《华尔街日报》早前报道，塔赫农支持的一家投资机构去年斥资5亿美元，购入特朗普父子创办的加密货币公司世界自由金融49%的股权。
-彭博社和《纽约时报》也曾报道，塔赫农支持的企业投资了特朗普另一名女婿库什纳创办的投资公司。路透社未能独立核实这些报道。
-美军今年1月抓获马杜罗后，特朗普政府实际上掌控了委内瑞拉。美国官员从3月起协助Gold Reserve与委内瑞拉政府接洽，争取取回项目权益。]]></summary>
-        <author>
-            <name>联合早报</name>
         </author>
     </entry>
     <entry>
@@ -376,65 +803,6 @@ VCG via Getty Images
 10月，中国西北部新疆首府乌鲁木齐。]]></summary>
         <author>
             <name>TIFFANY MAY</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[马斯克与SpaceX赠股惠及美国儿童 总值或超200亿美元]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188398</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188398"/>
-        <updated>2026-12-21T23:46:49.000Z</updated>
-        <summary type="html"><![CDATA[全球首富马斯克及旗下太空探索技术公司（SpaceX）星期一开始向920万名美国儿童的投资账户发放总值约28亿美元的股票，兑现一项总值可能超过200亿美元的捐赠承诺。
-综合路透社和彭博社报道，SpaceX上月宣布，将向每个已激活的“特朗普账户”捐赠一股公司股票，马斯克个人也将捐赠同等数量的股票。按星期一（12月21日）午盘股价计算，每个账户获赠的两股股票价值约304美元（约395新元）。 
-特朗普账户旨在通过享有税务优惠的股票投资账户，帮助未满18岁的美国儿童积累财富。2025年至2028年出生的美国儿童可获得联邦政府一次性注资1000美元，家庭每年则可存入最多5000美元。
-不过，计划推出近半年，超过7000万个账户中，大部分仍未被认领。一些家长对计划并不知情，另一些则担心失去政府福利，或不愿参与以特朗普命名的计划。
-特朗普星期一在佛罗里达州海湖庄园出席圆桌会议时，呼吁家长尽快认领孩子的账户，并感谢马斯克慷慨捐赠。
-若所有符合资格的账户均获认领，马斯克与SpaceX捐赠的股票总值可能超过200亿美元。马斯克此前表明，随着更多家长激活孩子的账户，他们将每月发放额外股票。
-美国国税局透露，迄今已有超过130亿美元存入特朗普账户。
-戴尔科技集团创办人迈克尔·戴尔与妻子此前也承诺捐赠62亿5000万美元，为2500万名美国儿童的账户各注资250美元。不过，戴尔上月底透露，这些账户中仍有超过九成未被认领。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[黄仁勋向员工道歉 承诺重赢信任]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188336</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188336"/>
-        <updated>2026-12-21T23:22:50.000Z</updated>
-        <summary type="html"><![CDATA[美国晶片巨头英伟达首席执行长黄仁勋就公司过去几周接连陷入风波向员工道歉，承诺将竭尽全力重新赢得员工的信任，并提振员工士气。
-彭博社引述一名收到内部备忘录的人士报道，黄仁勋星期一（12月21日）在给员工的年终信中写道：“过去几个星期对你们来说异常艰难，也让我深刻认识到自己的不足。” 
-黄仁勋在信中说：“我让你们失望了。我对个人的过失以及由此给你们带来的痛苦深感懊悔。” 
-他说：“我吸取了惨痛的教训。能重返公司是我的荣幸，我绝不会视为理所当然。我会不懈努力，重新赢得你们的信任，成为更好的领导者。我们将携手让公司更加强大。” 
-黄仁勋也透露，英伟达正加强对自身技术的保护，包括引入新的董事会监督机制，并由新的主管负责合规、安全和情报工作。
-黄仁勋在信中回顾英伟达今年取得的成果，包括推出人工智能（AI）个人电脑、新款AI晶片Vera Rubin，以及用于机器人和自动驾驶汽车的AI模型。
-他也强调保持AI开放的重要性，让个人、初创企业、小型企业和成熟企业都有能力创新和竞争。
-黄仁勋一直大力倡导开放权重AI模型，但关注AI安全的人士批评，这类模型缺乏防护措施，可能遭到滥用。
-黄仁勋说：“我们在模型中纳入安全防护和透明机制……我们将与政策制定者合作，确保AI既开放又安全。”
-他在信末重申：“我会全力以赴。”]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[美国国会通过人工智能晶片出口管制法案]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261222-10188340</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261222-10188340"/>
-        <updated>2026-12-21T23:16:47.000Z</updated>
-        <summary type="html"><![CDATA[美国国会一致通过一项全面收紧出口管制的法案，进一步限制中国获取先进人工智能（AI）晶片及晶片制造设备，并要求美国盟友加强对华出口限制。中国誓言采取坚决措施，维护国家利益及中国企业的合法权益。
-综合法新社和路透社报道，美国众议院星期一（12月21日）以331票赞成、零票反对通过法案，参议院前一天已一致表决通过。法案将交由总统特朗普签署，白宫尚未表明特朗普是否会签署成法。
-随着英伟达晶片疑遭转运至中国，以及首席执行官黄仁勋承认与超速国际（Megaspeed）前高管黄乐有婚外情，美国国会要求加强出口管制的呼声日益高涨。
-众议院外交事务委员会主席、共和党议员马斯特形容，这是美国国会迄今通过的最全面出口管制一揽子措施，旨在确保美国技术不会被用于增强威胁美国安全的军事力量。 
-这项立法整合了三项法案，分别为《人工智能监管法案》《晶片安全法案》和《硬件技术管制多边协调法案》。 
-第一项法案赋予国会更大的权力，监督商务部有关先进晶片出口的决定；第二项要求建立晶片位置验证机制，以打击走私活动，并规定获准出口晶片的企业须通报疑似违规转运事件。
-第三项则要求美国盟友采取类似的出口管制措施，尤其是针对输往中国的产品。若盟友不遵守相关规定，它们自身进口美国晶片也可能受阻。
-如果特朗普签署成为法律，将进一步限制AI晶片制造商英伟达和晶片制造设备巨头阿斯麦等企业在中国市场经营业务的能力。
-相关措施预计将对荷兰和日本的晶片制造设备供应商造成冲击。
-欧盟委员会主席冯德莱恩星期一批评，美国此举将引入具有域外效力的出口管制措施，连最亲密的伙伴也不例外。她呼吁美方把握法案生效前的时间窗口，与欧盟寻求共识。 
-荷兰首相耶滕此前也表明，将敦促特朗普反对相关限制措施。
-中国外交部发言人郭嘉昆在美国众议院表决前说，中方已就有关法案阐明严正立场，坚决反对美方泛化国家安全、滥用出口管制、滥行非法制裁。 
-他星期一说：“中方敦促美方尊重市场经济规律，停止将经贸问题政治化、武器化，为中美经贸合作创造良好环境。中方将采取坚决措施，坚定维护自身主权安全发展利益，保护中国企业正当权益。”
-特朗普过去一直力挺英伟达及黄仁勋，并反对部分晶片出口限制措施。目前尚不清楚他是否会动用总统否决权阻止法案生效。]]></summary>
-        <author>
-            <name>联合早报</name>
         </author>
     </entry>
     <entry>
@@ -613,86 +981,6 @@ Kenny Holston/The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[格陵兰总理：曾担忧美军仿效抓捕马杜罗将自己带走]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261221-10187865</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261221-10187865"/>
-        <updated>2026-12-21T15:24:00.000Z</updated>
-        <summary type="html"><![CDATA[格陵兰自治政府总理尼尔森透露，今年初美国总统特朗普下令对委内瑞拉采取军事行动、抓捕时任总统马杜罗后，他一度担心自己也会遭遇同样的命运。 
-路透社报道，美军今年1月在委内瑞拉抓捕马杜罗，引起远在北极地区的格陵兰高度警觉。格陵兰是丹麦的自治领地，特朗普此前多次表明有意取得格陵兰的控制权。
-根据星期一（12月21日）播出的采访，尼尔森告诉丹麦公共广播公司，美军抓捕马杜罗一事给他带来极大震撼。
-他说：“有时我想，如果他们真的要采取极端手段，不惜一切达到目的，那么只要他们来抓我，放过其他所有人，我也可以接受。”
-自2019年以来，特朗普一直以国家安全为由，主张美国应购买或取得地理位置具有战略意义、矿产资源丰富的格陵兰岛。
-马杜罗被捕数天后，特朗普告诉记者：“无论格陵兰人愿不愿意，我们都会采取行动。因为如果我们不这么做，俄罗斯或中国就会接管格陵兰，而我们不会让俄罗斯或中国成为我们的邻居。”
-尼尔森和格陵兰外交部长埃格德说，他们当时讨论了多项防范措施和应急预案，以确保格陵兰自治政府能够继续运作。
-埃格德告诉丹麦公共广播公司：“我几乎无法入睡，绝望的情绪不时占据上风。”
-他说，危机期间的一天晚上，除两名政府部长外，其余部长聚在一起共进晚餐，互相打气，就在这时，格陵兰首府努克突然停电。
-埃格德回忆说：“我们彼此凝视，心想，这下可能真的要发生了。”他没有透露事发的具体日期。
-今年1月25日，一场风暴损坏了格陵兰的输电线路，导致努克全城停电。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[德国央行：中国竞争拖累德国经济增长]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261221-10187850</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261221-10187850"/>
-        <updated>2026-12-21T15:18:08.000Z</updated>
-        <summary type="html"><![CDATA[德国央行星期一（12月21日）指出，中国在全球市场的竞争已成为制约德国经济增长的因素，凸显德国传统出口导向型工业面临的困境。 
-法新社报道，德国联邦银行在一份报告中说，若中国未扩大市场份额，2012年至2023年，德国对中国以外海外市场的出口增幅本可再高约两成。
-这份根据企业数据和国际贸易数据撰写的报告指出，中国的竞争导致德国同期出口增长损失约9.3%。
-报告说：“中国供应商带来的竞争压力尤其是在2020年以后明显加剧，德国出口因此受到更大冲击。”
-中国竞争对德国工业的影响不仅限于销售增长放缓，也使德国企业更可能放弃部分现有市场，或不再尝试开拓新市场。
-报告指出，上述因素占德国因中国竞争而蒙受的出口损失一半以上。
-德国受到的冲击尤为明显，因为机械、汽车及电子产品是德国工业的主要领域，而中国制造商近年来在这些领域取得了长足进步。
-德国企业在中国市场也感受到来自中国同行的竞争压力。
-德国央行指出，2022年至2025年，德国对华汽车出口大幅萎缩，降幅超过一半。
-中国汽车制造商尤其在电动车研发方面取得显著进展，德国车企却在向电动车转型的过程中面临重重困难。
-德国央行强调，中国工业取得成功并非仅仅依靠低廉的价格和政府补贴。
-报告说：“从较长时期来看，中国工业的技术水平和生产能力也有所提升。”
-德国央行认为，采取针对中国的贸易保护主义措施并非正确的应对方式。
-相反，德国应推行有利于企业发展的经济政策，精简行政程序、加强创新，并推动签署新的自由贸易协定，例如欧洲联盟与印度本月中旬签署的自贸协定。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[内坦亚胡称新政府取消对伊朗袭击计划 遭驳斥]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261221-10187836</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261221-10187836"/>
-        <updated>2026-12-21T15:12:13.000Z</updated>
-        <summary type="html"><![CDATA[以色列前总理内坦亚胡星期一（12月21日）声称，他曾下令对伊朗发动大规模袭击，但计划被继任者艾森科特取消。艾森科特领导的政党随即驳斥这一说法，指内坦亚胡撒谎。 
-法新社报道，内坦亚胡在国会告诉记者：“我们今天本应已完成对伊朗的大规模打击，进一步削弱伊朗，重创其大规模杀伤性武器制造计划，并加速伊朗政权垮台。”
-内坦亚胡是以色列执政时间最长的总理，过去30年来数度执政。他近几个月来一直主张再次打击伊朗。
-内坦亚胡本月10日在大选后的国会表决中失去总理职位，由艾森科特接任。他说，自己十多天前已下令尽快对伊朗发动大规模袭击。
-他说：“但从作出决定到原定发动袭击之间，政府换届了。”他指责艾森科特和与他长期不和的新任国防部长利伯曼行事仓促。
-艾森科特领导的正直党迅速否认内坦亚胡的说法，并称：“反对党领袖撒谎和散布虚假信息，就像呼吸一样自然。”
-“与这些严重指控相反，所有国家安全机构负责人都可以证实，没有任何军事打击准备工作被取消，艾森科特总理也没有叫停任何袭击行动。”
-正直党指责内坦亚胡“利用国家安全谋取个人利益。这种危险的做法在过去20年间已成为他的执政方式”。
-利伯曼则说，他也向美国官员核实过，确认并没有正在推进的袭击计划。
-自1979年伊朗革命以来，伊朗一直是以色列和美国的死敌。内坦亚胡曾誓言推翻伊朗政权。
-艾森科特则认为，这一目标并不现实，主张将重心放在阻碍伊朗备受争议的核计划取得进展。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[以军袭击加沙致六人死亡 联合国援助中心遭炮击]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261221-10187825</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261221-10187825"/>
-        <updated>2026-12-21T15:08:12.000Z</updated>
-        <summary type="html"><![CDATA[加沙当局星期一（12月21日）说，以色列军队炮击加沙一处收容流离失所者的联合国援助中心，造成包括一名儿童在内的三人死亡，另有三名男子在另一起空袭中丧命。 
-路透社报道，加沙民防部门说，救援人员从联合国近东巴勒斯坦难民救济和工程处（UNRWA）的一座仓库中寻获一男一女及一名儿童的遗体。这座设施在遭以军炮击时，收容着流离失所的巴勒斯坦人。
-近东救济工程处证实，位于加沙城东部的一处援助物资分发中心遭炮击。
-近东救济工程处最初称，遭炮击的是位于图法赫（Tuffah）街区的一处中心，但随后表示，经实地进一步核查，确认被击中的是另一栋建筑。
-近东救济工程处发言人说：“这处设施目前已停止运作，没有工作人员驻守。我们没有接到工程处工作人员在这起事件中伤亡的报告。”
-以色列军方说，正在调查有关通报，并称此前在加沙城造成三名男子死亡的空袭，目标是一名武装分子。
-以色列总理艾森科特定于星期二（22日）在美国佛罗里达州会见美国总统特朗普。 
-自艾森科特上任以来，加沙已有超过40名巴勒斯坦人死亡，其中包括至少六名儿童和三名妇女。以色列军方称，袭击针对的是武装分子，并指死者中至少有20人是哈马斯成员。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[US states secure $59M from AT&T after dual breaches exposed millions of customers’ data]]></title>
         <id>https://techcrunch.com/?p=3201871</id>
         <link href="https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"/>
@@ -713,111 +1001,12 @@ Kenny Holston/The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots]]></title>
-        <id>https://techcrunch.com/?p=3201834</id>
-        <link href="https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"/>
-        <updated>2026-12-21T14:34:10.000Z</updated>
-        <summary type="html"><![CDATA[Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.]]></summary>
-        <author>
-            <name>Aditya Mehta</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[应对地缘政治紧张 日本拟加快增建地下避难设施]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261221-10187478</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261221-10187478"/>
-        <updated>2026-12-21T14:08:32.000Z</updated>
-        <summary type="html"><![CDATA[日本地缘政治局势日趋紧张，政府拟加快增建地下避难设施。自民党提出应扩大利用地铁站和地下商业设施等空间，作为紧急避难场所，并通过税务优惠、财政补贴等措施，动员民间企业参与。 
-据报道，自民党的“防空避难设施及地下空间利用促进议员联盟” ，已拟定扩建地下防空设施的草案，准备在明年1月提交国会。
-草案显示，截至2026年4月，日本指定的避难场所有6万处，其中约九成设在地面，即学校、市政府办公楼等公共设施。虽然地面及地下设施的人口总覆盖率超过150%，但被认为更安全的地下设施占比仅为7%。
-草案提出在内阁设立“疏散设施整备推进本部”，统筹地下避难设施的建设工作。法案将要求建筑商在设计阶段，利用地下空间作为供民众暂住约两周的“特定临时避难设施”。
-此外，草案也提出为地下避难设施赋予“双重用途”，既可应对武力攻击，也能在发生大规模灾害时充当疏散场所。当局还计划制作线上地图，让民众在紧急情况也能迅速查找附近可供避难的设施。
-为了推动民间企业建设防空壕，草案提出为民企提供政和技术支援，包括减免土地房屋税，并对可用作避难设施的新建筑放宽容积率限制。此外，政府也将推动企业研发有效利用地下空间的相关技术和标准模型。
-《日本经济新闻》报道指出，对“台湾有事”的担忧，正加快日本扩建防空设施的步伐。
-在高市早苗上台前，前首相石破茂就曾依据美方“中国2027年将具备入侵台湾能力”的预测，将冲绳与那国岛的防空避难设施建设列为重点；与那国岛距离台湾仅约110公里。
-目前，与那国町新建的综合办公楼内已设有地下避难所。这个空间平时用作停车场和会议室，内部配备浴室、厨房和洗衣设施。与此同时，日本也在与那国岛、宫古岛和石垣岛扩大自卫队基地建设。　　 
-东京的地下商店街密布，被认为有潜力改造为避难场所。自民党的报告指出，在政府部门集中的东京都千代田区和港区，避难设施对当地人口的覆盖率仅约三至四成。如果白天市中心发生紧急事态，可能出现避难设施不足的情况。
-
-              
-日本青森八户市一家企业研制的核避难所设备，墙壁用的是铅板，并装有摄像头。（互联网照片）
-            
-东京目前也在响应政府号召，全面加快建设可应对弹道导弹袭击的地下避难设施。
-据报道，东京最深的地铁线路大江户线很可能被改造为避难隧道。它的其中一个地铁站“麻布十番”已公开计划，要把面积1400平方米的空间打造为防空壕，平时作为仓库使用，紧急时则会转变为供市民安全避难的设施。]]></summary>
-        <author>
-            <name>符祝慧</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中东船只接连遇袭推高油价 伊朗再下令停工节能]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261221-10187122</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261221-10187122"/>
-        <updated>2026-12-21T13:26:24.000Z</updated>
-        <summary type="html"><![CDATA[（迪拜/德黑兰综合电）中东海域接连发生船只遇袭事件，沙特阿拉伯港口和能源设施也遭也门胡塞武装袭击，加剧市场对原油供应中断的担忧，布伦特原油价格星期一一度突破每桶90美元。与此同时，为缓解日益严重的冬季能源短缺问题，伊朗全国政府机构星期二将暂停办公一天，这是当局本月第三次采取类似措施。 
-布伦特原油期货价格上周上涨超过6%，星期一（12月21日）早盘升破每桶90美元（约117新元），西得克萨斯中质原油（WTI）明年2月交割的期货价格也逼近每桶81美元（约105新元）。
-根据彭博社星期一早盘的报道，布伦特原油价格今年以来已累计上涨约49％，有望创下2021年以来最大年度涨幅。
-随着伊朗加大力度阻挠中东地区的石油出口，霍尔木兹海峡及伊拉克附近海域有更多船只遇袭。英国海上贸易行动办公室星期一通报，一艘散货船和一艘油轮在霍尔木兹海峡分别遭不明投射物击中，两船均发生火患。伊拉克附近海域星期天（20日）也发生无人机袭击事件，导致两艘油轮受损。 
-沙特阿拉伯领导的联军星期一说，胡塞武装星期天袭击沙特红海港口吉赞。沙特能源部官员说，袭击造成一人死亡、两人受伤，火势迅速受到控制，港口运作未受影响。
-彭博社分析指出，伊朗加大袭击力度，将给华尔街多家银行和国际能源署对明年全球石油供应过剩的预测增添变数，也可能使全球通胀压力持续。 
-不过，尽管上周船只遇袭事件频发，波斯湾产油国的石油出口量仍大致维持在战前水平。
-辉立Nova市场洞察部主管萨赫德瓦（Priyanka Sachdeva）指出，近期局势升级提醒市场，地缘政治风险溢价既能迅速消退，也能迅速回升。年底市场流动性偏低，可能进一步推高油价，但除非有明确迹象显示原油供应将出现长期且大规模的中断，否则油价难以持续上涨。
-美军目前仍对伊朗港口实施海上封锁。面对日益严重的能源短缺，伊朗政府正加紧采取节能措施。
-伊朗媒体报道，伊朗内阁已批准全国政府机构及国营中心于星期二（22日）关闭一天，以减少能源消耗。期间，部分指定银行网点、公共服务中心和执法机构仍照常运作。大学改为线上授课，其他学校则全面停课。
-伊朗本月9日和12日已两度宣布全国政府机构暂停办公一天，以节约能源和遏制流感传播。
-伊朗内政部副部长泽尼万德星期六（19日）说，战争导致能源基础设施受损，伊朗今年冬季的天然气供应形势更加严峻，短缺情况可能持续至明年3月上旬，当局有必要继续采取节能措施。
-伊朗拥有全球最丰富的天然气储量之一，但受多年制裁和投资不足影响，能源基础设施长期面临压力，冬季能源供应短缺已成为常态。 
-美国和以色列在战争初期对伊朗能源基础设施发动的空袭，进一步加剧供应短缺。入冬后，取暖和用电需求增加，也使能源供应更加吃紧。 
-为应对美国的海上封锁，伊朗也正积极寻找替代贸易通道。伊朗总统佩泽希齐扬本月16日说，伊朗过去超过75％的对外贸易通过海运完成，如今正致力于开辟新的贸易通道。
-伊朗最高国家安全委员会秘书雷扎伊早前接受国营电视台访问时也说，伊朗将成立经济安全委员会，以应对美国封锁，并加快落实各项经济措施。 
-他还在社交媒体发文称，伊朗武装部队已接到旨在打破美国海上封锁的指令，但未透露更多细节。]]></summary>
-        <author>
-            <name>李秈霓</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[有些词，背过了也未必读得懂]]></title>
         <id>d72d5859059865217f12ec2e5f28026b</id>
         <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E6%9C%89%E4%BA%9B%E8%AF%8D%EF%BC%8C%E8%83%8C%E8%BF%87%E4%BA%86%E4%B9%9F%E6%9C%AA%E5%BF%85%E8%AF%BB%E5%BE%97%E6%87%82"/>
         <updated>2026-12-21T13:20:00.000Z</updated>
         <author>
             <name>一天一篇经济学人(双语)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[冰岛当局为保护公众安全射杀两头北极熊]]></title>
-        <id>https://www.zaobao.com.sg/news/world/story20261221-10187411</id>
-        <link href="https://www.zaobao.com.sg/news/world/story20261221-10187411"/>
-        <updated>2026-12-21T13:16:32.000Z</updated>
-        <summary type="html"><![CDATA[冰岛警方和媒体说，当局发现两头北极熊后，认为它们极有可能造成安全威胁，而下令射杀。 
-法新社报道，冰岛没有原生北极熊种群。这两头北极熊据信是一对母子，很有可能是随浮冰漂流至冰岛的。
-星期天（12月20日）上午，有人在冰岛北部斯卡加半岛（Skagi）的一座农场附近发现两头北极熊。当局认为它们对当地居民的安全构成威胁，警方和海岸警卫队人员在内的约100人随后展开搜寻行动，并且出动直升机、无人机和热成像仪搜寻它们。
-冰岛西北部警察局长约纳松告诉冰岛公共广播电台：“这些动物是凶猛且行为难以预测的捕食者，我们对它们知之甚少，因此决定将两头北极熊射杀。”
-他说：“采取射杀以外的处置方式存在很大风险。这些动物一旦进入冰岛野外，我们就很难为它们提供援助，也不知道它们能否在那里长期生存。”
-体型较小的北极熊于星期天中午遭射杀，体型较大的北极熊则在星期一（21日）午夜刚过被射杀。
-冰岛自然科学研究所说，冰岛没有常年栖息的北极熊种群，但偶尔会有北极熊随海冰漂流至冰岛北部。
-由于它们对公众安全构成威胁，当局一般会将它们射杀。
-警方发言人斯图尔卢多蒂尔告诉法新社：“目前尚不清楚这两头北极熊是如何登上斯卡加半岛的。雷达图像并未显示附近有海冰。”
-她补充说，没有迹象显示当地还有其他北极熊。
-两头北极熊的遗体将被送往首都雷克雅未克的海洋与淡水研究所进行分析。]]></summary>
-        <author>
-            <name>联合早报</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[收视率飙升至第一，它拍出了成年人比爱情更上头的关系？]]></title>
-        <id>b81878417a236380738da15f9e440830</id>
-        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E6%94%B6%E8%A7%86%E7%8E%87%E9%A3%99%E5%8D%87%E8%87%B3%E7%AC%AC%E4%B8%80%EF%BC%8C%E5%AE%83%E6%8B%8D%E5%87%BA%E4%BA%86%E6%88%90%E5%B9%B4%E4%BA%BA%E6%AF%94%E7%88%B1%E6%83%85%E6%9B%B4%E4%B8%8A%E5%A4%B4%E7%9A%84%E5%85%B3%E7%B3%BB%EF%BC%9F"/>
-        <updated>2026-12-21T13:00:00.000Z</updated>
-        <author>
-            <name>三联生活周刊</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[博斯的音乐地狱：跨越500年的迷幻与幽默]]></title>
-        <id>f2bc69f98c8d1d72039369311c3409c1</id>
-        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E5%8D%9A%E6%96%AF%E7%9A%84%E9%9F%B3%E4%B9%90%E5%9C%B0%E7%8B%B1%EF%BC%9A%E8%B7%A8%E8%B6%8A500%E5%B9%B4%E7%9A%84%E8%BF%B7%E5%B9%BB%E4%B8%8E%E5%B9%BD%E9%BB%98"/>
-        <updated>2026-12-21T13:00:00.000Z</updated>
-        <author>
-            <name>三联生活周刊</name>
         </author>
     </entry>
     <entry>
@@ -851,13 +1040,13 @@ Kenny Holston/The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why People Hate Data Centers This Time Around]]></title>
-        <id>6b1b09b9c334233a99274b40</id>
-        <link href="https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"/>
+        <title type="html"><![CDATA[‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare]]></title>
+        <id>6b1af20fbe1e8318a5693505</id>
+        <link href="https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/"/>
         <updated>2026-12-21T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.]]></summary>
+        <summary type="html"><![CDATA[Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.]]></summary>
         <author>
-            <name>Molly Taft</name>
+            <name>Boone Ashworth</name>
         </author>
     </entry>
     <entry>
@@ -881,23 +1070,13 @@ Kenny Holston/The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare]]></title>
-        <id>6b1af20fbe1e8318a5693505</id>
-        <link href="https://www.wired.com/story/expired-tired-wired-smartglasses-ethics/"/>
+        <title type="html"><![CDATA[Why People Hate Data Centers This Time Around]]></title>
+        <id>6b1b09b9c334233a99274b40</id>
+        <link href="https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"/>
         <updated>2026-12-21T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.]]></summary>
+        <summary type="html"><![CDATA[For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.]]></summary>
         <author>
-            <name>Boone Ashworth</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog]]></title>
-        <id>6ad92df2b8149a1ae9655ccf</id>
-        <link href="https://www.wired.com/review/klipsch-flexus-core-300/"/>
-        <updated>2026-12-21T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.]]></summary>
-        <author>
-            <name>John Brandon</name>
+            <name>Molly Taft</name>
         </author>
     </entry>
     <entry>
@@ -908,6 +1087,16 @@ Kenny Holston/The New York Times
         <summary type="html"><![CDATA[A raft of reports document that more than 100 sites have been infected in recent weeks.]]></summary>
         <author>
             <name>Dan Goodin, Ars Technica</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog]]></title>
+        <id>6ad92df2b8149a1ae9655ccf</id>
+        <link href="https://www.wired.com/review/klipsch-flexus-core-300/"/>
+        <updated>2026-12-21T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.]]></summary>
+        <author>
+            <name>John Brandon</name>
         </author>
     </entry>
     <entry>
@@ -928,24 +1117,6 @@ Kenny Holston/The New York Times
         <summary type="html"><![CDATA[We take a look at how AT&T’s trade-in deals work to score you credits toward your new phone.]]></summary>
         <author>
             <name>Simon Hill</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[梁杰财追悼会现场，我见证了纽约华人的愤怒与发声]]></title>
-        <id>4509d6e5791bc0d3699b12f48a903d02</id>
-        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E6%A2%81%E6%9D%B0%E8%B4%A2%E8%BF%BD%E6%82%BC%E4%BC%9A%E7%8E%B0%E5%9C%BA%EF%BC%8C%E6%88%91%E8%A7%81%E8%AF%81%E4%BA%86%E7%BA%BD%E7%BA%A6%E5%8D%8E%E4%BA%BA%E7%9A%84%E6%84%A4%E6%80%92%E4%B8%8E%E5%8F%91%E5%A3%B0"/>
-        <updated>2026-12-21T09:32:00.000Z</updated>
-        <author>
-            <name>三联生活周刊</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[全国最爱打扮的城市：南上海，北______]]></title>
-        <id>01ca27ed7e44180d38792c489ed53c82</id>
-        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E5%85%A8%E5%9B%BD%E6%9C%80%E7%88%B1%E6%89%93%E6%89%AE%E7%9A%84%E5%9F%8E%E5%B8%82%EF%BC%9A%E5%8D%97%E4%B8%8A%E6%B5%B7%EF%BC%8C%E5%8C%97______"/>
-        <updated>2026-12-21T09:32:00.000Z</updated>
-        <author>
-            <name>三联生活周刊</name>
         </author>
     </entry>
     <entry>
@@ -978,15 +1149,6 @@ Kenny Holston/The New York Times
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[门店数量腰斩，昔日老商场纷纷押注的“救命稻草”失灵了吗？]]></title>
-        <id>4131f1cda3744e6e64f8c98815a53e9c</id>
-        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%89%E8%81%94%E7%94%9F%E6%B4%BB%E5%91%A8%E5%88%8A+%E9%97%A8%E5%BA%97%E6%95%B0%E9%87%8F%E8%85%B0%E6%96%A9%EF%BC%8C%E6%98%94%E6%97%A5%E8%80%81%E5%95%86%E5%9C%BA%E7%BA%B7%E7%BA%B7%E6%8A%BC%E6%B3%A8%E7%9A%84%E2%80%9C%E6%95%91%E5%91%BD%E7%A8%BB%E8%8D%89%E2%80%9D%E5%A4%B1%E7%81%B5%E4%BA%86%E5%90%97%EF%BC%9F"/>
-        <updated>2026-12-21T04:15:00.000Z</updated>
-        <author>
-            <name>三联生活周刊</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[日本大幅增加军费开支，对中国保持警惕]]></title>
         <id>https://cn.nytimes.com/asia-pacific/20261221/japan-china-takaichi-military-defense/</id>
         <link href="https://cn.nytimes.com/asia-pacific/20261221/japan-china-takaichi-military-defense/?utm_source=RSS"/>
@@ -1009,24 +1171,6 @@ Kim Kyung-Hoon/Reuters
         <summary type="html"><![CDATA[今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？查看全文]]></summary>
         <author>
             <name>大大大K</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[有伴侣的人，真的比单身的人更幸福吗？]]></title>
-        <id>503d41f722cd66de925cad29a7395cc7</id>
-        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E6%9C%89%E4%BC%B4%E4%BE%A3%E7%9A%84%E4%BA%BA%EF%BC%8C%E7%9C%9F%E7%9A%84%E6%AF%94%E5%8D%95%E8%BA%AB%E7%9A%84%E4%BA%BA%E6%9B%B4%E5%B9%B8%E7%A6%8F%E5%90%97%EF%BC%9F"/>
-        <updated>2026-12-21T02:38:00.000Z</updated>
-        <author>
-            <name>一天一篇经济学人(双语)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[年费社群（长期有效）]]></title>
-        <id>01601a78100587ee72bc0c10fc9f545f</id>
-        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E5%B9%B4%E8%B4%B9%E7%A4%BE%E7%BE%A4%EF%BC%88%E9%95%BF%E6%9C%9F%E6%9C%89%E6%95%88%EF%BC%89"/>
-        <updated>2026-12-21T02:38:00.000Z</updated>
-        <author>
-            <name>一天一篇经济学人(双语)</name>
         </author>
     </entry>
     <entry>
@@ -1057,16 +1201,6 @@ Maria Teresa Hernandez/Associated Press
 《沙丘》三部曲的终章片原定于周一和周二举行首映礼及观影活动，导演丹尼斯·维伦纽瓦也将到场。]]></summary>
         <author>
             <name>DERRICK BRYSON TAYLOR</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[In India, astrology apps have overtaken dating apps, with a boost from AI]]></title>
-        <id>https://techcrunch.com/?p=3201732</id>
-        <link href="https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"/>
-        <updated>2026-12-21T01:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.]]></summary>
-        <author>
-            <name>Jagmeet Singh</name>
         </author>
     </entry>
     <entry>
@@ -1104,36 +1238,6 @@ OpenAI 融资受阻
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[‘Dune’ director says ‘there’s no AI in the film’]]></title>
-        <id>https://techcrunch.com/?p=3201818</id>
-        <link href="https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"/>
-        <updated>2026-12-20T21:48:42.000Z</updated>
-        <summary type="html"><![CDATA["If it replaces human creativity, then there's a problem."]]></summary>
-        <author>
-            <name>Anthony Ha</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US Senate passes new chip export controls]]></title>
-        <id>https://techcrunch.com/?p=3201807</id>
-        <link href="https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"/>
-        <updated>2026-12-20T21:05:06.000Z</updated>
-        <summary type="html"><![CDATA[The House could take up the bill on Monday.]]></summary>
-        <author>
-            <name>Anthony Ha</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The underrated pleasures of an internet radio]]></title>
-        <id>https://techcrunch.com/?p=3196608</id>
-        <link href="https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"/>
-        <updated>2026-12-20T18:34:00.000Z</updated>
-        <summary type="html"><![CDATA[For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide]]></summary>
-        <author>
-            <name>Lucas Ropek</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[一个分水岭时刻：梁杰财之死如何改变了美国华人社区]]></title>
         <id>https://cn.nytimes.com/usa/20261221/liang-jiecai-protests-chinese-americans/</id>
         <link href="https://cn.nytimes.com/usa/20261221/liang-jiecai-protests-chinese-americans/?utm_source=RSS"/>
@@ -1161,16 +1265,6 @@ Atul Loke for The New York Times
 洪水冲毁尼泊尔的河畔村庄后，尼泊尔陆军成为一线救援力量。]]></summary>
         <author>
             <name>HANNAH BEECH,SAJAL PRADHAN,BINOD GHIMIRE</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Timothée Chalamet closes SNL with a plea for AI guardrails]]></title>
-        <id>https://techcrunch.com/?p=3201781</id>
-        <link href="https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"/>
-        <updated>2026-12-20T17:26:34.000Z</updated>
-        <summary type="html"><![CDATA[Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.]]></summary>
-        <author>
-            <name>Anthony Ha</name>
         </author>
     </entry>
     <entry>
@@ -1231,15 +1325,6 @@ Atul Loke for The New York Times
         <summary type="html"><![CDATA[OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.]]></summary>
         <author>
             <name>Reece Rogers</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[本期《经济学人》最值得读的10篇文章]]></title>
-        <id>40aa2ae2e1a5196dc81dfc06fa3a6eb5</id>
-        <link href="http://weixin.sogou.com/weixin?type=2&amp;query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E6%9C%AC%E6%9C%9F%E3%80%8A%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%E3%80%8B%E6%9C%80%E5%80%BC%E5%BE%97%E8%AF%BB%E7%9A%8410%E7%AF%87%E6%96%87%E7%AB%A0"/>
-        <updated>2026-12-20T08:23:00.000Z</updated>
-        <author>
-            <name>一天一篇经济学人(双语)</name>
         </author>
     </entry>
     <entry>
@@ -1341,16 +1426,6 @@ Atul Loke for The New York Times
 本文为会员文章，出自《单篇文章》，订阅后可阅读全文。]]></summary>
         <author>
             <name>少数派编辑部</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[中国古代寺庙认神指南]]></title>
-        <id>https://sspai.com/post/119975</id>
-        <link href="https://sspai.com/post/119975"/>
-        <updated>2026-12-19T07:45:30.000Z</updated>
-        <summary type="html"><![CDATA[说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ...查看全文]]></summary>
-        <author>
-            <name>中天与大瓶子</name>
         </author>
     </entry>
     <entry>
@@ -1482,76 +1557,6 @@ Lexi Parra/The New York Times]]></summary>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Best Gifts Under $25 for Everyone on Your List (2026)]]></title>
-        <id>6ab189a56596909b88d213c4</id>
-        <link href="https://www.wired.com/story/best-gifts-under-25-2026/"/>
-        <updated>2026-12-18T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[We found genuinely good presents for home cooks, teens, coffee lovers, and the person who already has everything.]]></summary>
-        <author>
-            <name>Kat Merck</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What to Watch: The 20 Best Movies About Technology, AI, and Surveillance]]></title>
-        <id>6b0de8959f49167b39a80762</id>
-        <link href="https://www.wired.com/story/the-20-most-wired-movies-of-all-time/"/>
-        <updated>2026-12-18T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.]]></summary>
-        <author>
-            <name>WIRED Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors]]></title>
-        <id>6b0dfa4adfab7708b43a466b</id>
-        <link href="https://www.wired.com/story/the-20-most-wired-books-of-all-time/"/>
-        <updated>2026-12-18T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.]]></summary>
-        <author>
-            <name>WIRED Staff</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking]]></title>
-        <id>5d6e9ef6c9ac8d000838acc2</id>
-        <link href="https://www.wired.com/gallery/best-electric-bikes/"/>
-        <updated>2026-12-18T10:43:00.000Z</updated>
-        <summary type="html"><![CDATA[I tested the best electric bikes in every category, from commuters and mountain bikes to foldables and cruisers.]]></summary>
-        <author>
-            <name>Adrienne So</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say]]></title>
-        <id>6b206c17af16525736942632</id>
-        <link href="https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/"/>
-        <updated>2026-12-18T10:30:00.000Z</updated>
-        <summary type="html"><![CDATA[As long as you’re honest about your polycule and don’t care if your mom finds out.]]></summary>
-        <author>
-            <name>Tess Owen, Maddy Varner</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Fusion Company Put Its Power Plant Design Through Peer Review]]></title>
-        <id>6b22dda8b3c5e62009507142</id>
-        <link href="https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/"/>
-        <updated>2026-12-18T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Xcimer Energy plans to use lasers and molten salt to generate power. Unusually, it’s releasing peer-reviewed papers detailing the science behind its first proposed power plant.]]></summary>
-        <author>
-            <name>Brian Kahn</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[本周看什么 | 最近值得一看的 9 部作品]]></title>
-        <id>https://sspai.com/post/120995</id>
-        <link href="https://sspai.com/post/120995"/>
-        <updated>2026-12-18T09:41:08.000Z</updated>
-        <summary type="html"><![CDATA[☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...查看全文]]></summary>
-        <author>
-            <name>少数派编辑部</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[台湾“造芯”奇迹背后：商业眼光与政府扶持的结合]]></title>
         <id>https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/</id>
         <link href="https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/?utm_source=RSS"/>
@@ -1609,56 +1614,6 @@ Eric Lee for The New York Times
 英伟达首席执行官黄仁勋，摄于去年。该公司的芯片正处于美中围绕人工智能主导权展开的地缘政治较量的中心。]]></summary>
         <author>
             <name>AARON KROLIK</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Gear That’s Helping Me Become a Minimalist Traveler]]></title>
-        <id>6b242c50e6c6c7705264995e</id>
-        <link href="https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/"/>
-        <updated>2026-12-17T23:18:08.000Z</updated>
-        <summary type="html"><![CDATA[I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.]]></summary>
-        <author>
-            <name>Les Shu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Do Feds Care About AI Researchers’ Sex Lives?]]></title>
-        <id>6b22fed8c11f5d256e0d82cf</id>
-        <link href="https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/"/>
-        <updated>2026-12-17T21:19:42.000Z</updated>
-        <summary type="html"><![CDATA[This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.]]></summary>
-        <author>
-            <name>Brian Barrett, Zoë Schiffer, Tess Owen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him]]></title>
-        <id>6b241dd500ac678aae52ed70</id>
-        <link href="https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/"/>
-        <updated>2026-12-17T20:47:10.000Z</updated>
-        <summary type="html"><![CDATA[Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.]]></summary>
-        <author>
-            <name>Justin Ling</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own]]></title>
-        <id>6b21539dcca392f825ce310d</id>
-        <link href="https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"/>
-        <updated>2026-12-17T19:36:49.000Z</updated>
-        <summary type="html"><![CDATA[The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.]]></summary>
-        <author>
-            <name>Tess Owen</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years]]></title>
-        <id>6b241db46abe6b250d7e2ee5</id>
-        <link href="https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"/>
-        <updated>2026-12-17T19:02:36.000Z</updated>
-        <summary type="html"><![CDATA[Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.]]></summary>
-        <author>
-            <name>Aarian Marshall</name>
         </author>
     </entry>
     <entry>
